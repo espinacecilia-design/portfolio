@@ -1,0 +1,127 @@
+---
+pagetitle: "Cecilia Espina | Digital Marketing, Content & Social Media Portfolio"
+description: "Portfolio of Cecilia Espina, a Los Angeles digital marketer focused on short-form content, social strategy and audience engagement for beauty, lifestyle and entertainment brands."
+page-layout: full
+title-block-style: none
+image: images/og-card.jpg
+---
+
+::: {.band .column-screen}
+::: {.band-inner .hero-grid}
+:::: {}
+<p class="eyebrow">Digital Marketing · Content & Social Media</p>
+<p class="script-name">Cecilia</p>
+<h1 class="display-name">Espina</h1>
+
+<p class="hero-tagline">I make short-form content people watch to the end, and I can tell you why they did.</p>
+
+<p class="hero-sub">MS Digital Marketing candidate at Cal Poly Pomona with a psychology degree, beauty-retail experience and an analytics toolkit (GA4, SQL, R). Bilingual in English and Spanish, based in Los Angeles.</p>
+
+[See my marketing work](digital-marketing.qmd){.btn-cream}
+[Download resume (PDF)](files/Cecilia_Espina_Resume.pdf){.btn-outline-cream}
+::::
+
+:::: {}
+<div class="camera-frame"><img src="images/headshot.png" alt="Headshot of Cecilia Espina smiling" width="340" height="420"></div>
+::::
+:::
+:::
+
+::: {.stat-row}
+<div class="stat"><span class="num">440K+</span><span class="lbl">TikTok views in 12 months</span></div>
+<div class="stat"><span class="num">~15%</span><span class="lbl">engagement rate (likes, comments, shares ÷ views)</span></div>
+<div class="stat"><span class="num">82.5K</span><span class="lbl">views on my top video, a hyperlocal campaign</span></div>
+<div class="stat"><span class="num">13</span><span class="lbl">Google, HubSpot, AMA and DataCamp certifications</span></div>
+:::
+
+## Who I Am
+
+I'm a digital marketing coordinator in the making. My psychology degree shapes how I work: I care as much about *why* someone chooses a brand as I do about how the campaign looks. I learned that on the sales floor at Sally Beauty, watching shoppers discover, compare and pick products at the shelf, and I use it every time I script a hook or plan a content calendar.
+
+Today I create short-form content on TikTok, build Shopify storefronts and product feeds, and analyze audience data in GA4, BigQuery and R as part of my MS in Digital Marketing at Cal Poly Pomona.
+
+## What I'm Looking For
+
+A **coordinator-level role in Los Angeles** where strategy, content and audience engagement meet, ideally at a **beauty, lifestyle, entertainment or music brand**. I'm happiest when I can plan the content, make it, and then read the numbers to make the next post better.
+
+## What I Bring
+
+::: {.pillars}
+<div class="pillar"><h3>Content that stops the scroll</h3><p>Shooting, editing and captioning short-form video in CapCut, with text-overlay hooks and posting rhythms built for the For You Page.</p></div>
+<div class="pillar"><h3>Social strategy</h3><p>Channel plans, content pillars, branded events and 12-month content calendars, like the one I led for a downtown LA golf studio.</p></div>
+<div class="pillar"><h3>Ecommerce know-how</h3><p>Shopify storefronts, Google Merchant Center product feeds and Shopping-ad title optimization.</p></div>
+<div class="pillar"><h3>My edge: analytics</h3><p>GA4 + BigQuery SQL, survey research in Qualtrics, and statistics in R, so my creative choices come with evidence.</p></div>
+:::
+
+## Featured Work
+
+::: {.card-grid}
+<div class="pcard">
+<img src="images/content-haunted-mansion.jpg" alt="Still from a short-form video of Disneyland's Haunted Mansion decorated for Halloween" loading="lazy">
+<div class="pcard-body">
+<p class="eyebrow">Content Creation</p>
+<h3>440K Views on TikTok</h3>
+<p>Short-form lifestyle and local content, plus a hyperlocal East LA campaign that reached 82,500+ views on one video.</p>
+<a class="pcard-link" href="digital-marketing.html#content">Read the case study →</a>
+</div></div>
+
+<div class="pcard">
+<img src="images/projects/golf-plan.jpg" alt="Golf Performance Lab digital marketing plan section from Cecilia's portfolio" loading="lazy">
+<div class="pcard-body">
+<p class="eyebrow">Social Strategy · Client</p>
+<h3>Golf Performance Lab</h3>
+<p>Led social strategy for a 12-month client plan: four platforms, five content pillars and seven branded events.</p>
+<a class="pcard-link" href="digital-marketing.html#social">See the strategy →</a>
+</div></div>
+
+<div class="pcard">
+<img src="images/projects/ga4-sql-pack.jpg" alt="Preview of the GA4-4 SQL Pack report with eight BigQuery queries" loading="lazy">
+<div class="pcard-body">
+<p class="eyebrow">Analytics</p>
+<h3>GA4 + BigQuery SQL Pack</h3>
+<p>Eight SQL queries on GA4 ecommerce events, from Black Friday top purchases to a purchase funnel.</p>
+<a class="pcard-link" href="marketing-analytics.qmd">See all analytics work →</a>
+</div></div>
+:::
+
+## Education
+
+| Degree | School | Year |
+|---|---|---|
+| M.S. Digital Marketing | Cal Poly Pomona | Expected 2028 |
+| B.A. Psychology | Cal Poly Pomona | 2022 |
+
+## Certifications
+
+Every certification links to its verification page.
+
+::: {.cert-grid}
+<div class="cert"><span class="issuer">Google</span><a href="https://skillshop.credential.net/0e66ab3c-ef37-4562-bb38-c0a40c226558">Google Ads Search</a></div>
+<div class="cert"><span class="issuer">Google</span><a href="https://skillshop.credential.net/3e09921c-133b-40cd-a775-8870cf930ead">AI-Powered Shopping Ads</a></div>
+<div class="cert"><span class="issuer">Google</span><a href="https://skillshop.credential.net/9c844d97-23d4-4b88-89cc-0cd32704642f">Google Analytics</a></div>
+<div class="cert"><span class="issuer">HubSpot</span><a href="https://app-na2.hubspot.com/academy/achievements/ntqw8ffz/en/1/cecilia-espina/inbound-marketing-certified">Inbound Marketing</a></div>
+<div class="cert"><span class="issuer">HubSpot</span><a href="https://app-na2.hubspot.com/academy/achievements/wj284z72/en/1/cecilia-espina/inbound-marketing-optimization-certified">Inbound Marketing Optimization</a></div>
+<div class="cert"><span class="issuer">HubSpot</span><a href="https://app-na2.hubspot.com/academy/achievements/8fjx0538/en/1/cecilia-espina/email-marketing-certified">Email Marketing</a></div>
+<div class="cert"><span class="issuer">HubSpot</span><a href="https://app-na2.hubspot.com/academy/achievements/d619t8n4/en/1/cecilia-espina/digital-advertising-certified">Digital Advertising</a></div>
+<div class="cert"><span class="issuer">HubSpot</span><a href="https://app-na2.hubspot.com/academy/achievements/7fv1y7tx/en/1/cecilia-espina/hubspot-reporting-certified">HubSpot Reporting</a></div>
+<div class="cert"><span class="issuer">AMA × LinkedIn</span><a href="https://www.linkedin.com/learning/certificates/4cdeebf01fc5ab11c01f037960b1650e73bb9c47fc9629bf2ac4874e3b21034f">Generative AI for Marketing (Professional Certificate)</a></div>
+<div class="cert"><span class="issuer">LinkedIn Learning</span><a href="https://www.linkedin.com/learning/certificates/833d14afbd8d61d00808a7f91af9d0171ac87df8b937bdf8ea5e66472cb19faa">Data Analytics with BigQuery & Looker Studio</a></div>
+<div class="cert"><span class="issuer">LinkedIn Learning</span><a href="https://www.linkedin.com/learning/certificates/526c87290e17424693782baadcea7d944b820b2d6b153e4a277f458e148267ed">Excel PivotTables & PivotCharts</a></div>
+<div class="cert"><span class="issuer">DataCamp</span><a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/1fb0a550b579f0311311dee7d848e501991f6f01">Intermediate SQL</a></div>
+<div class="cert"><span class="issuer">DataCamp</span><a href="https://espinacecilia-design.github.io/6500/introduction-to-bigquery.html">Introduction to BigQuery</a></div>
+:::
+
+## Tools I Use
+
+<span class="chip">CapCut</span><span class="chip">Canva</span><span class="chip">TikTok</span><span class="chip">Instagram</span><span class="chip">HubSpot</span><span class="chip">Shopify</span><span class="chip">Google Merchant Center</span><span class="chip">Google Ads</span><span class="chip">GA4</span><span class="chip">BigQuery (SQL)</span><span class="chip">Looker Studio</span><span class="chip">Qualtrics</span><span class="chip">R & Quarto</span><span class="chip">Excel</span><span class="chip">Google Workspace</span><span class="chip">Microsoft 365</span>
+
+::: {.band .column-screen style="margin-top:3rem;margin-bottom:0;"}
+::: {.band-inner style="text-align:center;"}
+<p class="eyebrow">Let's work together</p>
+<h2 style="margin-top:0;font-size:3rem;">Hiring for content, social or marketing coordination?</h2>
+<p>I'd love to hear about your team and the audience you're trying to reach.</p>
+
+[Email me](mailto:espinacecilia@gmail.com){.btn-cream}
+[Connect on LinkedIn](https://www.linkedin.com/in/espina-ceciliae/){.btn-outline-cream}
+:::
+:::

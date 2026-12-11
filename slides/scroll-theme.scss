@@ -1,0 +1,124 @@
+/*-- scss:defaults --*/
+// Same brand system as the portfolio site
+$espresso: #3b322b;
+$taupe:    #574c44;
+$cream:    #efe3cc;
+$paper:    #f8f3ea;
+$sand:     #d9c4a0;
+$rust:     #9a5a32;
+$ink:      #2e2721;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $rust;
+$presentation-heading-color: $espresso;
+$presentation-heading-font: "Bebas Neue", "Arial Narrow", sans-serif;
+$presentation-heading-font-weight: 400;
+$presentation-heading-text-transform: none;
+$presentation-heading-letter-spacing: 0.02em;
+$presentation-font-size-root: 30px;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+$presentation-h2-font-size: 2.3em;
+$presentation-h3-font-size: 1.3em;
+$code-block-bg: #fffaf2;
+$code-block-border-color: $sand;
+$code-block-font-size: 0.6em;
+$selection-bg: $sand;
+
+/*-- scss:rules --*/
+.reveal .slides section { text-align: left; }
+.reveal h2 { line-height: 1; margin-bottom: 0.6em; }
+.reveal h3 { font-family: "Inter", sans-serif; font-weight: 700; letter-spacing: 0; }
+.reveal strong { color: $rust; }
+
+// Footer + slide number in brand colors
+.reveal .footer { color: $taupe; font-size: 0.4em; letter-spacing: 0.08em; text-transform: uppercase; }
+.reveal .slide-number { background: transparent; color: $taupe; font-size: 0.5em; }
+.reveal .progress { color: $rust; height: 5px; }
+
+// ---------- Dark slides ----------
+.reveal .slides section.dark {
+  color: $cream;
+  h2, h3 { color: $cream; }
+  strong { color: $sand; }
+}
+// Dark slides get the espresso background via the slide background (set in JS-free way)
+.reveal .slide-background.dark { background-color: $espresso; }
+
+// ---------- Cover ----------
+.reveal .kicker { display: block; font-size: 0.55em; text-transform: uppercase; letter-spacing: 0.22em; color: $sand; font-weight: 700; margin-top: 1.2em; }
+.reveal .mega { display: block; font-family: "Bebas Neue", sans-serif; font-size: 4.6em; line-height: 0.85; color: $cream; }
+.reveal .mega.outline { color: transparent; -webkit-text-stroke: 2px $cream; }
+.reveal .lede { display: block; color: $cream; font-size: 0.85em; margin-top: 0.8em; max-width: 22em; }
+.reveal .cam { border-radius: 26px; border: 14px solid #1f1a16; box-shadow: 0 20px 40px rgba(0,0,0,0.45); background: $taupe; max-height: 560px; margin-top: 0.4em; }
+.reveal .pill { display: inline-block; border: 2px solid $cream; color: $cream; border-radius: 999px; padding: 0.2em 0.8em; font-size: 0.6em; margin: 1.2em 0.4em 0 0; }
+
+// ---------- Section dividers ----------
+.reveal .slides section.section h1 { font-family: "Bebas Neue", sans-serif; color: $cream; font-size: 4em; font-weight: 400; }
+.reveal .section-sub { color: $cream; font-family: "Allura", cursive; font-size: 1.6em; }
+
+// ---------- Funnel steps ----------
+.funnel-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6em; margin-top: 0.8em; }
+.funnel-steps .step { display: block; background: rgba(239,227,204,0.1); border: 1px solid rgba(239,227,204,0.3); border-top: 6px solid $rust; border-radius: 14px; padding: 0.7em; font-size: 0.8em; }
+.funnel-steps .step strong { font-family: "Bebas Neue", sans-serif; font-size: 1.8em; font-weight: 400; color: $cream; }
+.takeaway { margin-top: 1em; font-size: 0.85em; border-left: 6px solid $rust; padding: 0.3em 0 0.3em 0.7em; }
+.dark .takeaway { border-color: $sand; }
+.fine { display: block; font-size: 0.45em; color: $sand; margin-top: 0.6em; }
+
+// ---------- Icon list + quote ----------
+.icon-list ul { list-style: none; margin: 0; }
+.icon-list li { margin-bottom: 0.55em; font-size: 0.9em; }
+.icon-list .ic { display: inline-block; width: 1.6em; }
+.quote-card { background: $espresso; color: $cream; border-radius: 18px; padding: 1.1em 1.2em; font-size: 1em; font-style: italic; line-height: 1.35; margin-top: 0.4em; }
+
+// ---------- Section color helpers ----------
+.reveal .phone { border-radius: 26px; border: 10px solid #1f1a16; max-height: 520px; box-shadow: 0 14px 30px rgba(0,0,0,0.4); }
+
+// ---------- Playbook ----------
+.playbook { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7em; margin-top: 0.4em; }
+.play { background: #fff; border: 1px solid $sand; border-radius: 16px; padding: 0.7em 0.8em; font-size: 0.75em; }
+.play .n { display: block; font-family: "Bebas Neue", sans-serif; font-size: 2.4em; color: $rust; line-height: 1; }
+.play h3 { margin: 0.2em 0 0.3em; font-size: 1.05em; }
+
+// ---------- Big stats (auto-animate) ----------
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6em; margin-top: 1.2em; }
+.big-stat { text-align: center; }
+.big-stat .num { display: block; font-family: "Bebas Neue", sans-serif; font-size: 4.5em; line-height: 0.95; color: $cream; }
+.stat-grid .big-stat .num { font-size: 3.2em; }
+.big-stat .lbl { display: block; color: $sand; font-size: 0.75em; }
+section > .big-stat { margin-top: 1.4em; }
+
+// ---------- CSS bar chart ----------
+.bars { margin-top: 0.6em; }
+.bar-row { margin-bottom: 0.5em; }
+.bar-row > p { display: grid; grid-template-columns: 5.5em 1fr; align-items: center; gap: 0.6em; margin: 0; }
+.bar-row .bl { font-weight: 600; font-size: 0.8em; }
+.bar-row .bar { display: block; width: max(var(--w), 3.4em); background: $rust; border-radius: 0 10px 10px 0; padding: 0.2em 0.5em; white-space: nowrap; }
+.bar-row .bv { color: #fff; font-weight: 700; font-size: 0.75em; }
+.bars .bar-row:not(:first-child) .bar { background: $taupe; }
+
+// ---------- CSS donut ----------
+.donut {
+  width: 360px; height: 360px; border-radius: 50%; margin: 0.4em auto;
+  background: conic-gradient($rust calc(var(--p) * 1%), $sand 0);
+  display: grid; place-items: center; position: relative;
+  &::after { content: ""; position: absolute; inset: 70px; background: $paper; border-radius: 50%; }
+  .donut-num { position: relative; z-index: 1; font-family: "Bebas Neue", sans-serif; font-size: 2.4em; color: $espresso; }
+}
+
+// ---------- Funnel ----------
+.funnel { margin-top: 0.3em; }
+.funnel .f { display: flex; justify-content: space-between; align-items: center; width: var(--w); margin: 0 auto 0.3em; background: $rust; color: #fff; border-radius: 10px; padding: 0.35em 0.8em; font-size: 0.7em; min-width: 12em; }
+.funnel .f:nth-child(even) { background: #b5703f; }
+.funnel .fl { font-weight: 600; }
+.funnel .fv { font-family: "Bebas Neue", sans-serif; font-size: 1.35em; letter-spacing: 0.03em; }
+
+// ---------- Mini cards ----------
+.mini-card { background: #fff; border: 1px solid $sand; border-top: 6px solid $rust; border-radius: 14px; padding: 0.6em 0.8em; font-size: 0.75em; min-height: 7.5em; }
+.mini-card .wk { display: block; font-family: "Bebas Neue", sans-serif; font-size: 1.8em; color: $rust; margin: 0 0 0.2em; line-height: 1; }
+.mini-card h3 { font-family: "Bebas Neue", sans-serif; font-weight: 400; font-size: 1.8em; color: $rust; margin: 0 0 0.2em; }
+
+// Code blocks
+.reveal pre { border-radius: 12px; box-shadow: none; }
+.reveal pre code { max-height: 470px; }
+.dark .reveal pre code, .dark pre code { background: #fffaf2; }

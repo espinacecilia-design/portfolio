@@ -1,0 +1,114 @@
+---
+title: "Marketing Analytics"
+subtitle: "My differentiator: I can make the content and measure what it did."
+pagetitle: "Marketing Analytics Work | GA4, BigQuery SQL & R | Cecilia Espina"
+description: "GA4 and BigQuery SQL queries, survey research and statistical analysis in R (ANOVA, regression, factor analysis) by digital marketer Cecilia Espina."
+toc: true
+toc-title: "On this page"
+toc-location: right
+---
+
+Creative instinct gets a post made. Data tells you which post to make next. These projects show how I go from a business question to a query or model, and then to a plain-language recommendation a marketing team can act on. Each card opens the full report I published with Quarto.
+
+::: {.pillars}
+<div class="pillar"><h3>01 · Ask</h3><p>Turn a marketing goal into a specific, answerable question.</p></div>
+<div class="pillar"><h3>02 · Prepare</h3><p>Audit, clean and document the data so results can be trusted and reproduced.</p></div>
+<div class="pillar"><h3>03 · Analyze</h3><p>Pick the right method: SQL aggregation, a t-test, regression or factor analysis.</p></div>
+<div class="pillar"><h3>04 · Recommend</h3><p>Lead with the insight, then show the evidence.</p></div>
+:::
+
+## Web & Ecommerce Analytics {#web}
+
+```{=html}
+<div class="card-grid">
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/ga4-sql-pack/ga4-sql-pack.html"><img src="images/projects/ga4-sql-pack.jpg" alt="Preview of the GA4-4 SQL Pack report" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">GA4 · BigQuery · SQL</p>
+<h3>GA4 + BigQuery SQL Pack</h3>
+<p>Eight queries on Google Merchandise Store GA4 event data: daily mobile page views, Black Friday top purchases, revenue by device, engagement time, a multi-CTE purchase funnel and a conversion-rate join. Each query comes with the business question it answers.</p>
+<p><span class="chip">UNNEST</span><span class="chip">CTEs</span><span class="chip">JOINs</span><span class="chip">_TABLE_SUFFIX</span></p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/ga4-sql-pack/ga4-sql-pack.html">Open the report →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/introduction-to-bigquery.html"><img src="images/projects/bigquery.jpg" alt="Preview of the Introduction to BigQuery learning notes with DataCamp certificate" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">BigQuery · DataCamp</p>
+<h3>Introduction to BigQuery</h3>
+<p>Course-completion evidence and my learning notes on BigQuery architecture, data types, query writing and cost optimization, the foundation for the GA4 work.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/introduction-to-bigquery.html">Open the notes →</a>
+</div></div>
+</div>
+```
+
+## Consumer & Survey Research {#survey}
+
+The Case 31 series uses a real member survey from the **Employees Federal Credit Union (EFCU)** to explain why members weren't borrowing. I took it from raw SPSS file to final insights. It's the same workflow I'm now using for my capstone loyalty-program survey.
+
+```{=html}
+<div class="card-grid">
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/IC10-case31/IC10-2-1-Data-Preparation-Case-31.html"><img src="images/projects/case31-data-prep.jpg" alt="Preview of the Case 31 data preparation report" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Step 1 · Data preparation</p>
+<h3>Cleaning a 40-Question Survey</h3>
+<p>Imported the SPSS file, repaired labels, recoded "no opinion" answers, reverse-coded items and saved an analysis-ready file.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/IC10-case31/IC10-2-1-Data-Preparation-Case-31.html">Open the report →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/IC10-case31/IC_Case31_Reliability-FactorAnalysis_Cecilia_Espina.html"><img src="images/projects/case31-reliability.jpg" alt="Preview of the Case 31 reliability and factor analysis report" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Step 2 · Measurement</p>
+<h3>Reliability & Factor Analysis</h3>
+<p>Checked whether multi-item scales hold together (KMO, Bartlett's test, Cronbach's α) before combining them into composite scores.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/IC10-case31/IC_Case31_Reliability-FactorAnalysis_Cecilia_Espina.html">Open the report →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/IC10-case31/IC_Case31_H1-H2_Summary_Cecilia_Espina.html"><img src="images/projects/case31-h1h2.jpg" alt="Title slide of the Case 31 H1 and H2 summary deck" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Step 3 · Hypothesis tests</p>
+<h3>Group Differences (H1–H2)</h3>
+<p>One-way ANOVA and a paired t-test, presented as an insight-first Revealjs slide deck.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/IC10-case31/IC_Case31_H1-H2_Summary_Cecilia_Espina.html">Open the slides →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/IC10-case31/Case31_H5a-H5d_Espina.html"><img src="images/projects/case31-h5.jpg" alt="Title slide of the Case 31 H5a to H5d regression deck" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Step 4 · Drivers analysis</p>
+<h3>What Drives Member Attitudes? (H5)</h3>
+<p>A multiple regression testing which factors drive members' attitude toward the credit union's operational efficiency.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/IC10-case31/Case31_H5a-H5d_Espina.html">Open the slides →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/IC10-case31/M13_Case31_CFA_Cecilia_Espina.html"><img src="images/projects/case31-cfa.jpg" alt="Preview of the Case 31 confirmatory factor analysis report" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Step 5 · Confirmatory factor analysis</p>
+<h3>Measurement Model (CFA in lavaan)</h3>
+<p>Tested whether survey items measure what they claim. One construct held up, and one didn't, so I recommended re-specifying it rather than forcing a weak model.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/IC10-case31/M13_Case31_CFA_Cecilia_Espina.html">Open the report →</a>
+</div></div>
+
+<div class="pcard">
+<a href="https://espinacecilia-design.github.io/6500/W06survey/consumer-panel-report.html"><img src="images/projects/consumer-panel.jpg" alt="Preview of the consumer panel experience report" loading="lazy"></a>
+<div class="pcard-body">
+<p class="eyebrow">Survey design · Field research</p>
+<h3>Consumer Panel Experience</h3>
+<p>I joined consumer panels like YouGov as a respondent and documented confusing survey questions and what they taught me about designing better surveys.</p>
+<a class="pcard-link" href="https://espinacecilia-design.github.io/6500/W06survey/consumer-panel-report.html">Open the report →</a>
+</div></div>
+</div>
+```
+
+## Analytics Toolkit
+
+<span class="chip chip-dark">GA4</span><span class="chip chip-dark">BigQuery SQL</span><span class="chip chip-dark">Looker Studio</span><span class="chip chip-dark">R (tidyverse, lavaan)</span><span class="chip chip-dark">Quarto</span><span class="chip chip-dark">Qualtrics</span><span class="chip chip-dark">SPSS data</span><span class="chip chip-dark">Excel PivotTables</span><span class="chip chip-dark">HubSpot Reporting</span><span class="chip chip-dark">GitHub</span>
+
+::: {.callout-tip appearance="simple"}
+## Why this matters for a content role
+The same habits I use in these reports, like defining the metric first, checking the data and leading with the takeaway, are how I'd report on a brand's social channels every week.
+:::

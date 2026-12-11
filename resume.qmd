@@ -1,0 +1,24 @@
+---
+title: "Resume"
+subtitle: "Digital Marketing · Content & Social Media · Marketing Analytics"
+pagetitle: "Resume | Cecilia Espina, Digital Marketing Coordinator Candidate"
+description: "Resume of Cecilia Espina: MS Digital Marketing candidate at Cal Poly Pomona with content creation, social strategy, ecommerce and analytics experience in Los Angeles."
+---
+
+[Download PDF](files/Cecilia_Espina_Resume.pdf){.btn-rust download="Cecilia_Espina_Resume.pdf"}
+[Email me](mailto:espinacecilia@gmail.com){.btn-outline-rust}
+
+<object class="resume-frame" data="files/Cecilia_Espina_Resume.pdf#view=FitH" type="application/pdf" aria-label="Cecilia Espina resume PDF">
+<p>Your browser can't display the PDF here. [Download the resume instead](files/Cecilia_Espina_Resume.pdf).</p>
+</object>
+
+## At a Glance
+
+**Summary.** Digital marketing graduate student with a psychology background and a focus on why people choose the brands they do. Experienced in short-form content (440,000+ views, ~15% engagement), ecommerce (Shopify, Merchant Center) and analytics (GA4, SQL, Excel). Beauty-retail experience at Sally Beauty; bilingual in English and Spanish.
+
+| Role | Organization | Years |
+|---|---|---|
+| Independent Content Creator | TikTok | 2025 – Present |
+| Assistant Teacher | Arts in Action Elementary School | 2023 – Present |
+| Housing Specialist | Pacific Clinics | 2022 – 2023 |
+| Sales Associate | Sally Beauty | 2019 – 2021 |

@@ -1,0 +1,62 @@
+---
+title: "How I Track This Site"
+subtitle: "Setting up Google Analytics 4 on a Quarto website hosted on GitHub Pages."
+pagetitle: "GA4 Setup for a Quarto Portfolio Website | Cecilia Espina"
+description: "How Cecilia Espina set up Google Analytics 4 on her Quarto portfolio website: property, web data stream, measurement ID, enhanced measurement and UTM tagging."
+toc: true
+toc-title: "Steps"
+toc-location: right
+---
+
+Measuring this site is part of the portfolio. Here's exactly how I set up tracking, the same way I would for a brand's website.
+
+## 1. Create the GA4 property
+
+In [Google Analytics](https://analytics.google.com), go to **Admin → Create → Property**. I named it "Cecilia Espina Portfolio," set the time zone to **Pacific Time** and the currency to **USD**.
+
+## 2. Add a web data stream
+
+Under **Admin → Data streams → Add stream → Web**, I entered the site URL:
+
+```
+https://espinacecilia-design.github.io/portfolio/
+```
+
+GA4 then gives a **Measurement ID** in the format `G-XXXXXXXXXX`.
+
+## 3. Connect it to Quarto
+
+Quarto has GA4 built in. One line in `_quarto.yml` adds the tracking tag to every page:
+
+```yaml
+website:
+  google-analytics: "G-XXXXXXXXXX"   # my Measurement ID
+```
+
+After re-rendering and pushing to GitHub, every page loads the GA4 tag.
+
+## 4. Turn on enhanced measurement
+
+In the web stream settings, **Enhanced measurement** tracks these automatically, with no extra code:
+
+- **Page views** for every portfolio page
+- **Scrolls** when a visitor reaches 90% of a page
+- **Outbound clicks**, e.g., when someone opens one of my project reports or my LinkedIn
+- **File downloads**, e.g., my resume PDF
+
+## 5. Tag the links I share
+
+Each link I share carries **UTM parameters** (`utm_source`, `utm_medium`, `utm_campaign`), so GA4's Traffic acquisition report can separate LinkedIn, TikTok and resume visitors. The full list is on the [Traffic Report](traffic-report.qmd#my-utm-links) page.
+
+## 6. Verify it works
+
+I opened the site in a private browser window and checked **Reports → Realtime** in GA4. My visit appeared within a few seconds. Standard reports take 24–48 hours to fill in.
+
+## 7. Track what matters most
+
+In **Admin → Events**, I marked `file_download` as a **key event**, so a resume download counts as a conversion. That's the clearest signal that a recruiter is interested.
+
+::: {.callout-tip appearance="simple"}
+## Privacy note
+GA4 collects anonymous usage data only. This site has no forms and collects no personal information.
+:::

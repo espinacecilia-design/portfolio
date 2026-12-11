@@ -1,0 +1,36 @@
+---
+title: "Scroll to Store"
+subtitle: "A talk on turning attention into action, built in Quarto Revealjs"
+pagetitle: "Scroll to Store: Content Strategy & Analytics Talk | Cecilia Espina"
+description: "Revealjs presentation by Cecilia Espina: a TikTok campaign case study (440K+ views, ~15% engagement) and a GA4 BigQuery purchase-funnel analysis."
+---
+
+Click inside the slides and use the **arrow keys** to move through them. Press **F** for full screen, **S** for speaker notes and **M** for the menu.
+
+<div class="slide-frame-wrap">
+<iframe src="slides/scroll-to-store.html" title="Scroll to Store slide deck by Cecilia Espina" loading="lazy" allowfullscreen></iframe>
+</div>
+
+[Open the slides in a new tab](slides/scroll-to-store.html){.btn-rust target="_blank"}
+[View the source code](https://github.com/espinacecilia-design/portfolio/tree/main/slides){.btn-outline-rust}
+
+## What the Talk Covers
+
+1. **The framework:** attention → engagement → action
+2. **Case study:** a hyperlocal TikTok campaign that reached 82,500+ views
+3. **The numbers:** 440K+ views, ~15% engagement, 78.6% of views from the For You Page
+4. **The analytics edge:** a GA4 + BigQuery purchase funnel and where shoppers drop off
+5. **Application:** a 30-day test-and-measure plan for a brand
+
+## How I Styled the Slides
+
+| Technique | Where to see it |
+|---|---|
+| Custom SCSS theme (`scroll-theme.scss`) in my portfolio's espresso, cream and rust palette | Every slide |
+| Self-hosted Bebas Neue, Allura and Inter fonts | Titles, section dividers, body |
+| Textured backgrounds and per-slide background colors | Cover, dark slides, section dividers |
+| Auto-animate transitions | "The results," slides 7 → 8 |
+| Fragments to pace the story | Playbook, bar chart, funnel |
+| Line-by-line code highlighting | SQL query slide |
+| Charts built with plain HTML + CSS variables (no images) | Bar chart, donut, funnel |
+| Speaker notes, slide menu, progress bar, slide numbers | Press **S** and **M** |

@@ -1,0 +1,344 @@
+---
+pagetitle: "Scroll to Store | Cecilia Espina"
+description: "A Revealjs talk by Cecilia Espina on short-form content strategy and the analytics behind it, from TikTok views to an ecommerce purchase funnel."
+format:
+  revealjs:
+    theme: [default, scroll-theme.scss]
+    css: slide-fonts.css
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-number: c/t
+    progress: true
+    hash: true
+    transition: fade
+    background-transition: fade
+    transition-speed: fast
+    controls: true
+    menu: true
+    preview-links: false
+    code-line-numbers: false
+    highlight-style: a11y
+    footer: "Cecilia Espina · Scroll to Store"
+    pdf-separate-fragments: false
+---
+
+## {.cover background-image="../images/texture.jpg" background-size="420px" background-repeat="repeat" background-color="#3b322b" background-opacity="0.12"}
+
+::: {.columns}
+:::: {.column width="62%"}
+[Cecilia Espina presents]{.kicker}
+
+[Scroll]{.mega}
+[to Store]{.mega .outline}
+
+[How I turn attention into action, and how I prove it with data]{.lede}
+::::
+
+:::: {.column width="38%"}
+![](../images/headshot.png){.cam fig-alt="Headshot of Cecilia Espina"}
+::::
+:::
+
+::: {.notes}
+Hi, I'm Cecilia Espina. This talk is about the path from someone scrolling past your brand to someone buying from it, and how I use both content and data to move people along it.
+:::
+
+## Every brand is fighting for a thumb {.dark background-color="#3b322b"}
+
+::: {.funnel-steps}
+[**Attention**<br>Will they stop scrolling?]{.step .fragment}
+[**Engagement**<br>Will they like, comment or share?]{.step .fragment}
+[**Action**<br>Will they visit, sign up or buy?]{.step .fragment}
+:::
+
+::: {.fragment .takeaway}
+My job: design for each step, **then measure** whether it worked.
+:::
+
+::: {.notes}
+I think about marketing as three questions. Will they stop? Will they engage? Will they act? Content wins the first two. Analytics tells you whether you're actually winning the third.
+:::
+
+## Why I think this way
+
+::: {.columns}
+:::: {.column width="50%"}
+::: {.icon-list}
+- [🧠]{.ic} **Psychology B.A.:** why people choose
+- [💄]{.ic} **Sally Beauty:** how shoppers pick at the shelf
+- [🎬]{.ic} **TikTok creator:** what makes people stop
+- [📊]{.ic} **MS Digital Marketing:** GA4, SQL, R
+:::
+::::
+
+:::: {.column width="50%"}
+::: {.quote-card}
+"I'm as curious about *why* someone chooses a brand as I am about what the campaign looks like."
+:::
+::::
+:::
+
+::: {.notes}
+My background is a mix: psychology, beauty retail, creating content myself, and now graduate analytics training. That combination is what this talk is built on.
+:::
+
+# Case study {.section background-color="#9a5a32"}
+
+[A hyperlocal TikTok campaign]{.section-sub}
+
+## The challenge {.dark background-color="#3b322b"}
+
+::: {.columns}
+:::: {.column width="55%"}
+A lost pet in **East LA and Boyle Heights**, and a need to reach as many neighbors as possible, fast.
+
+- A paper flyer reaches **one block**
+- A group chat reaches **people you already know**
+- The For You Page reaches **strangers nearby**
+::::
+
+:::: {.column width="45%"}
+![](../images/content-lillys-cafe.jpg){.phone fig-alt="Short-form video still from East Los Angeles"}
+::::
+:::
+
+::: {.notes}
+Here's the situation. A pet went missing in East LA. Flyers and group chats only reach people you already know. TikTok's For You Page can put a video in front of strangers in the neighborhood, and those are exactly the people who might have seen the pet.
+:::
+
+## The playbook
+
+::: {.playbook}
+::: {.play .fragment .fade-up}
+[01]{.n}
+
+### Hook in the first second
+Text overlays so the message lands with the **sound off**.
+:::
+
+::: {.play .fragment .fade-up}
+[02]{.n}
+
+### One source of truth
+A **pinned post** that every new viewer finds first.
+:::
+
+::: {.play .fragment .fade-up}
+[03]{.n}
+
+### A reason to come back
+**Regular updates** turned viewers into repeat sharers.
+:::
+:::
+
+::: {.notes}
+Three moves. First, a text-overlay hook, because most people scroll with the sound off. Second, a pinned post as the single source of truth. Third, regular updates, which gave people a reason to come back and share again.
+:::
+
+## The results {auto-animate="true" .dark background-color="#3b322b"}
+
+::: {.big-stat}
+[82.5K+]{.num}
+[views on the top campaign video]{.lbl}
+:::
+
+## The results {auto-animate="true" .dark background-color="#3b322b"}
+
+::: {.stat-grid}
+::: {.big-stat}
+[82.5K+]{.num}
+[top campaign video]{.lbl}
+:::
+::: {.big-stat}
+[440K+]{.num}
+[views across 12 months]{.lbl}
+:::
+::: {.big-stat}
+[~15%]{.num}
+[engagement rate]{.lbl}
+:::
+:::
+
+::: {.notes}
+The top campaign video reached more than 82,500 views. Across the year, my content earned more than 440,000 views at roughly a 15% engagement rate.
+:::
+
+## Where the engagement came from
+
+::: {.bars}
+::: {.bar-row .fragment}
+[Likes]{.bl}
+[[58,300]{.bv}]{.bar style="--w: 100%"}
+:::
+::: {.bar-row .fragment}
+[Shares]{.bl}
+[[4,000]{.bv}]{.bar style="--w: 6.9%"}
+:::
+::: {.bar-row .fragment}
+[Comments]{.bl}
+[[3,300]{.bv}]{.bar style="--w: 5.7%"}
+:::
+:::
+
+::: {.fragment .takeaway}
+(58.3K + 4K + 3.3K) ÷ 440K views ≈ **15% engagement**. And **4,000 shares** means viewers did the distribution for me.
+:::
+
+::: {.notes}
+Breaking it down: mostly likes, but the number I care about is shares. Four thousand shares means viewers were actively passing the content along. For a campaign like this, sharing is the whole point.
+:::
+
+## Who saw it
+
+::: {.columns}
+:::: {.column width="45%"}
+::: {.donut style="--p: 78.6"}
+[78.6%]{.donut-num}
+:::
+::::
+
+:::: {.column width="55%"}
+### of all views came from the **For You Page**
+
+Most viewers **didn't follow me**. The algorithm pushed the videos to new people because the hooks held attention.
+
+::: {.fragment .takeaway}
+Lesson for brands: **reach is earned by watch time**, not follower count.
+:::
+::::
+:::
+
+::: {.notes}
+Seventy-eight point six percent of views came from the For You Page, so most people who saw these videos didn't follow me. That's the lesson I'd bring to any brand: reach is earned by holding attention.
+:::
+
+# The analytics edge {.section background-color="#3b322b"}
+
+[What happens after the scroll?]{.section-sub}
+
+## Following shoppers into the store
+
+GA4 ecommerce events in BigQuery, Google Merchandise Store, December 2020
+
+```{.sql code-line-numbers="|2-6|9-13|16-18"}
+WITH session_events AS (
+  SELECT user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params)
+      WHERE key = 'ga_session_id') AS ga_session_id, event_name
+  FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
+  WHERE _TABLE_SUFFIX BETWEEN '20201201' AND '20201231'
+),
+session_flags AS (
+  SELECT CONCAT(user_pseudo_id, '-', CAST(ga_session_id AS STRING)) AS session_key,
+    LOGICAL_OR(event_name = 'view_item')      AS viewed_item,
+    LOGICAL_OR(event_name = 'add_to_cart')    AS added_to_cart,
+    LOGICAL_OR(event_name = 'purchase')       AS purchased
+  FROM session_events GROUP BY session_key
+)
+SELECT
+  COUNTIF(viewed_item)   AS view_item_sessions,
+  COUNTIF(added_to_cart) AS add_to_cart_sessions,
+  COUNTIF(purchased)     AS purchase_sessions
+FROM session_flags;
+```
+
+::: {.notes}
+Content gets people to the store, but what happens next? This is a shortened version of a query from my GA4 SQL Pack. It unnests the session ID from GA4's event parameters, collapses events to one row per session, and counts how many sessions reach each step of the funnel.
+:::
+
+## The funnel it revealed {.dark background-color="#3b322b"}
+
+::: {.funnel}
+[[Sessions]{.fl}[131,793]{.fv}]{.f style="--w:100%"}
+[[Viewed an item]{.fl}[27,976]{.fv}]{.f .fragment style="--w:78%"}
+[[Added to cart]{.fl}[8,450 · 30.2%]{.fv}]{.f .fragment style="--w:58%"}
+[[Began checkout]{.fl}[4,362 · 51.6%]{.fv}]{.f .fragment style="--w:42%"}
+[[Purchased]{.fl}[2,116 · 48.5%]{.fv}]{.f .fragment style="--w:30%"}
+:::
+
+[Bar widths are not to scale; percentages are step-to-step conversion.]{.fine}
+
+::: {.fragment .takeaway}
+The biggest leak is **view → cart**. That's a content problem as much as a pricing one: better product video, reviews and hooks.
+:::
+
+::: {.notes}
+Out of about 132 thousand sessions, roughly 28 thousand viewed a product, and only 30 percent of those added to cart. That's the biggest drop. As a content marketer, that's where I'd focus: product videos, creator reviews and stronger hooks on the product page.
+:::
+
+## How I'd apply this for your brand
+
+::: {.columns}
+:::: {.column width="32%"}
+::: {.mini-card}
+[Week 1–2]{.wk}
+
+**Hook testing.** 3 openings per idea, sound-off first.
+:::
+::::
+:::: {.column width="32%"}
+::: {.mini-card}
+[Week 3]{.wk}
+
+**Double down.** Scale what wins on watch time and shares.
+:::
+::::
+:::: {.column width="32%"}
+::: {.mini-card}
+[Week 4]{.wk}
+
+**Close the loop.** UTM links + GA4 funnel to see who bought.
+:::
+::::
+:::
+
+::: {.notes}
+Here's how I'd put this to work at a beauty, lifestyle or entertainment brand. Test hooks first, scale what earns watch time and shares, then tag links with UTMs so GA4 shows which content actually drives purchases.
+:::
+
+## Behind these slides {.dark background-color="#3b322b"}
+
+::: {.columns}
+:::: {.column width="50%"}
+- Custom **SCSS theme** that matches my portfolio brand
+- Self-hosted **Bebas Neue, Allura & Inter** fonts
+- **Auto-animate** on the results slides
+- **Fragments** to pace the story
+- **Line-highlighted SQL** with an accessible color scheme
+- **CSS-only charts**: the bars, donut and funnel are plain HTML
+- **Speaker notes** (press `S`)
+::::
+
+:::: {.column width="50%"}
+```{.scss}
+// scroll-theme.scss
+$espresso: #3b322b;
+$cream:    #efe3cc;
+$rust:     #9a5a32;
+
+.funnel .f {
+  width: var(--w);
+  background: $rust;
+}
+```
+::::
+:::
+
+::: {.notes}
+A quick look at how the deck is built. It's a Quarto Revealjs presentation with my own SCSS theme in the same colors and fonts as my portfolio. The charts are pure CSS driven by a width variable, so there are no images to go blurry. Press S to see speaker notes.
+:::
+
+## {.cover background-image="../images/texture.jpg" background-size="420px" background-repeat="repeat" background-color="#3b322b" background-opacity="0.12"}
+
+[Thank you]{.mega}
+
+[Let's make something people stop scrolling for.]{.lede}
+
+[espinacecilia\@gmail.com](mailto:espinacecilia@gmail.com){.pill}
+[LinkedIn](https://www.linkedin.com/in/espina-ceciliae/){.pill}
+[Portfolio](../index.html){.pill}
+
+::: {.notes}
+Thanks for watching. You can reach me by email or LinkedIn, and everything I mentioned is on my portfolio site.
+:::

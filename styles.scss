@@ -1,0 +1,202 @@
+/*-- scss:defaults --*/
+// Brand palette taken from "Cecilia's Portfolio" (Canva): espresso + cream, film-camera creator look
+$espresso: #3b322b;
+$taupe:    #574c44;
+$cream:    #efe3cc;
+$paper:    #f8f3ea;
+$sand:     #d9c4a0;
+$rust:     #9a5a32;
+$ink:      #2e2721;
+
+$primary: $rust;
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $rust;
+$headings-color: $espresso;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Bebas Neue", "Oswald", "Arial Narrow", sans-serif;
+$headings-font-weight: 400;
+$navbar-bg: $espresso;
+$navbar-fg: $cream;
+$navbar-hl: #ffffff;
+$footer-bg: $espresso;
+$footer-fg: $cream;
+$border-radius: 10px;
+$code-color: $rust;
+
+/*-- scss:rules --*/
+body { font-size: 1.02rem; line-height: 1.65; }
+
+h1, h2, h3, .title { letter-spacing: 0.02em; line-height: 1.05; }
+h2 { font-size: 2.4rem; margin-top: 2.75rem; border-bottom: none; }
+h3 { font-size: 1.6rem; margin-top: 1.75rem; }
+h4 { font-family: $font-family-sans-serif; font-weight: 600; font-size: 1.05rem; }
+
+.navbar { border-bottom: 3px solid $sand; }
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-size: 1.7rem; letter-spacing: 0.06em; }
+.navbar .nav-link { font-weight: 500; font-size: 0.95rem; }
+.navbar .nav-link.active { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: $sand; }
+.dropdown-menu { background: $paper; border: 1px solid $sand; }
+.dropdown-item:hover { background: $cream; }
+
+// Page title block
+.quarto-title-block .quarto-title-banner, #title-block-header { margin-bottom: 1.5rem; }
+.quarto-title .title { font-size: 3.4rem; }
+.quarto-title .subtitle, p.subtitle { font-family: $font-family-sans-serif; color: $taupe; font-size: 1.15rem; }
+
+// ---------- Dark textured bands (hero sections) ----------
+.band {
+  background-color: $espresso;
+    color: $cream;
+  padding: 3.5rem 1.5rem;
+  margin: 0 0 2.5rem 0;
+  h1, h2, h3 { color: $cream; }
+  a { color: $sand; }
+  p { color: $cream; }
+}
+.band-inner { max-width: 1100px; margin: 0 auto; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.script-name { font-family: "Allura", cursive; font-size: 4.2rem; line-height: 0.9; color: $cream; margin: 0; }
+.display-name { font-family: $headings-font-family; font-size: 6.5rem; line-height: 0.88; color: $cream; margin: 0 0 1rem 0; letter-spacing: 0.02em; }
+.hero-tagline { font-size: 1.25rem; font-weight: 500; color: $cream; max-width: 34rem; }
+.hero-sub { color: $sand !important; max-width: 34rem; }
+
+// Headshot inside a "camera screen" frame (echoes the portfolio cover)
+.camera-frame {
+  background: #1f1a16;
+  border-radius: 28px;
+  padding: 18px 18px 26px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  max-width: 340px;
+  margin-left: auto;
+  position: relative;
+  &::before {
+    content: "● REC";
+    position: absolute; top: 26px; left: 30px; z-index: 2;
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: #e86a5a;
+  }
+  img { width: 100%; border-radius: 14px; display: block; background: $taupe; }
+}
+
+// ---------- Buttons ----------
+.btn-cream, .btn-outline-cream, .btn-rust, .btn-outline-rust {
+  display: inline-block; border-radius: 999px; padding: 0.55rem 1.25rem; font-weight: 600;
+  text-decoration: none !important; margin: 0.25rem 0.5rem 0.25rem 0; font-size: 0.95rem;
+  transition: transform .15s ease, background .15s ease;
+  &:hover { transform: translateY(-2px); }
+}
+.btn-cream { background: $cream; color: $espresso !important; }
+.btn-outline-cream { border: 2px solid $cream; color: $cream !important; }
+.btn-rust { background: $rust; color: #fff !important; }
+.btn-outline-rust { border: 2px solid $rust; color: $rust !important; }
+
+// ---------- Stat tiles ----------
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.stat {
+  background: #fff; border: 1px solid $sand; border-radius: 14px; padding: 1.1rem 1.2rem;
+  .num { font-family: $headings-font-family; font-size: 2.8rem; line-height: 1; color: $rust; display: block; }
+  .lbl { font-size: 0.88rem; color: $taupe; display: block; margin-top: 0.3rem; }
+}
+.band .stat { background: rgba(239,227,204,0.08); border-color: rgba(239,227,204,0.25);
+  .num { color: $cream; } .lbl { color: $sand; } }
+
+// ---------- Eyebrow / chips ----------
+.eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; font-weight: 700; color: $rust; margin-bottom: 0.25rem; }
+.band .eyebrow { color: $sand; }
+.chip { display: inline-block; background: $cream; color: $espresso; border-radius: 999px; padding: 0.2rem 0.75rem; margin: 0.15rem 0.2rem 0.15rem 0; font-size: 0.82rem; font-weight: 500; }
+.chip-dark { background: $espresso; color: $cream; }
+
+// ---------- Cards ----------
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.4rem; margin: 1.25rem 0 2rem; }
+.card-grid.two { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); }
+.pcard {
+  background: #fff; border: 1px solid $sand; border-radius: 16px; overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: 0 2px 0 rgba(59,50,43,0.06);
+  transition: transform .18s ease, box-shadow .18s ease;
+  &:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(59,50,43,0.14); }
+  img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid $sand; margin: 0; }
+  .pcard-body { padding: 1rem 1.15rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+  h3 { font-size: 1.55rem; margin: 0.15rem 0 0.4rem; }
+  p { font-size: 0.95rem; margin-bottom: 0.6rem; }
+  .pcard-link { margin-top: auto; font-weight: 600; text-decoration: none; }
+  .pcard-link:hover { text-decoration: underline; }
+}
+
+// Case study block: image + text side by side
+.case {
+  display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem; align-items: start;
+  background: #fff; border: 1px solid $sand; border-radius: 18px; padding: 1.5rem; margin: 1.5rem 0 2.25rem;
+  h3 { margin-top: 0; }
+  &.reverse { grid-template-columns: 1.5fr 1fr; }
+}
+.role-box { background: $cream; border-radius: 12px; padding: 0.9rem 1.1rem; margin: 0.75rem 0; font-size: 0.95rem;
+  strong { color: $espresso; } }
+.phone-pair { display: flex; gap: 0.8rem; justify-content: center;
+  img { width: 46%; border-radius: 18px; border: 6px solid #1f1a16; box-shadow: 0 10px 24px rgba(0,0,0,0.2); margin: 0; } }
+
+// Certifications
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.75rem; margin: 1rem 0 2rem; }
+.cert { background: #fff; border: 1px solid $sand; border-left: 5px solid $rust; border-radius: 10px; padding: 0.7rem 0.9rem;
+  .issuer { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: $taupe; font-weight: 700; display: block; }
+  a, span.name { font-weight: 600; text-decoration: none; color: $espresso; }
+  a:hover { color: $rust; text-decoration: underline; } }
+
+// Two-column "what I bring" list
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.2rem; margin: 1rem 0 2rem; }
+.pillar { border-top: 4px solid $rust; padding-top: 0.75rem;
+  h3 { margin: 0 0 0.3rem; font-size: 1.6rem; } p { font-size: 0.95rem; margin: 0; } }
+
+// Resume embed
+.resume-frame { width: 100%; height: 1100px; border: 1px solid $sand; border-radius: 12px; background: #fff; }
+
+// Slide embed
+.slide-frame-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden;
+  border: 8px solid #1f1a16; box-shadow: 0 16px 36px rgba(0,0,0,0.25); margin: 1.25rem 0 1.5rem;
+  iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; } }
+
+// Tables
+table { font-size: 0.95rem; }
+thead th { background: $espresso; color: $cream; font-weight: 600; border: none !important; }
+
+.callout { border-radius: 10px; }
+
+// Footer
+.nav-footer { border-top: 3px solid $sand; font-size: 0.88rem; }
+.nav-footer a { color: $sand; }
+
+// Make bands bleed edge to edge in Quarto's page grid
+main.content > .band:first-child, .band.full { margin-top: -1rem; }
+
+@media (max-width: 860px) {
+  .hero-grid, .case, .case.reverse { grid-template-columns: 1fr; }
+  .camera-frame { margin: 0 auto; max-width: 280px; }
+  .display-name { font-size: 4.5rem; }
+  .script-name { font-size: 3.2rem; }
+  .card-grid.two { grid-template-columns: 1fr; }
+  .resume-frame { height: 700px; }
+}
+
+// ---------- Placeholders you must replace (dashed boxes) ----------
+.gap {
+  border: 2px dashed $rust; background: #fff6ee; color: $rust; border-radius: 12px;
+  padding: 1.1rem 1.2rem; margin: 1rem 0 1.5rem; font-size: 0.95rem;
+  strong { color: $rust; }
+}
+.kpi-empty .num { color: $sand !important; }
+
+// Palette swatches (SEO & Site Build page)
+.swatches { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1rem 0 1.5rem; }
+.swatch { width: 130px; border: 1px solid $sand; border-radius: 12px; overflow: hidden; background: #fff; font-size: 0.8rem;
+  .sw { height: 70px; } .meta { padding: 0.4rem 0.6rem; } code { color: $ink; } }
+.check-list ul { list-style: none; padding-left: 0; }
+.check-list li::before { content: "✓"; color: $rust; font-weight: 700; margin-right: 0.5rem; }
+
+// The meta description is for search engines; hide its duplicate in the visible title block
+#title-block-header .description { display: none; }

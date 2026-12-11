@@ -1,0 +1,408 @@
+[
+  {
+    "objectID": "analytics/seo.html",
+    "href": "analytics/seo.html",
+    "title": "SEO & Site Build",
+    "section": "",
+    "text": "Hiring managers and recruiters at beauty, lifestyle, entertainment and music brands in Los Angeles who are filling content, social media or marketing coordinator roles. Every choice below is about helping that person answer one question in under a minute: can she make content that works, and does she know how to measure it?"
+  },
+  {
+    "objectID": "analytics/seo.html#who-this-site-is-for",
+    "href": "analytics/seo.html#who-this-site-is-for",
+    "title": "SEO & Site Build",
+    "section": "",
+    "text": "Hiring managers and recruiters at beauty, lifestyle, entertainment and music brands in Los Angeles who are filling content, social media or marketing coordinator roles. Every choice below is about helping that person answer one question in under a minute: can she make content that works, and does she know how to measure it?"
+  },
+  {
+    "objectID": "analytics/seo.html#design-philosophy",
+    "href": "analytics/seo.html#design-philosophy",
+    "title": "SEO & Site Build",
+    "section": "Design Philosophy",
+    "text": "Design Philosophy\n\nOne personal brand. The site uses the same espresso-and-cream palette, condensed display type and film-camera details as my Canva portfolio deck, so the deck, site and slides feel like one creator.\nCreative first, data close behind. Content work leads the navigation; analytics sits right next to it as my differentiator.\nShow, then tell. Each project leads with a visual and a number, then explains my role.\nEasy to scan. Big numbers, short paragraphs, consistent project cards, and every project one click away.\n\n\nPalette\n\n\n\n\n\n\nEspresso#3b322b\n\n\n\n\n\n\n\nCream#efe3cc\n\n\n\n\n\n\n\nRust (accent)#9a5a32\n\n\n\n\n\n\n\nSand#d9c4a0\n\n\n\n\n\n\n\nPaper#f8f3ea\n\n\n\n\n\nType\n\nBebas Neue: headlines\n\n\nAllura: signature accents\n\n\nInter: body text, chosen for readability on screens\n\n\n\nHow it’s built\nA Quarto website with a custom SCSS theme (styles.scss) layered on Bootstrap’s Cosmo theme. The theme sets Sass variables ($primary, $body-bg, $headings-font-family) and adds reusable components: project cards, stat tiles, chips and dark hero bands. The slides use a matching Revealjs theme. All the source code is on GitHub."
+  },
+  {
+    "objectID": "analytics/seo.html#seo-checklist",
+    "href": "analytics/seo.html#seo-checklist",
+    "title": "SEO & Site Build",
+    "section": "SEO Checklist",
+    "text": "SEO Checklist\n\n\nUnique page titles with my name and the page’s topic (e.g., “Digital Marketing Work | Content, Social Media & Ecommerce”)\nMeta descriptions written for every page, under ~160 characters\nDescriptive URLs: /digital-marketing.html, /marketing-analytics.html\nXML sitemap generated automatically by Quarto from site-url (/sitemap.xml)\nrobots.txt that allows crawling and points to the sitemap\nOpen Graph and Twitter cards, so links shared on LinkedIn show my photo and title\nAlt text on every image\nOne H1 per page and a logical H2/H3 heading order\nFast pages: compressed images, lazy loading and self-hosted fonts\nMobile-friendly responsive layout\nInternal links between related pages, plus external links to every project report"
+  },
+  {
+    "objectID": "analytics/seo.html#search-console",
+    "href": "analytics/seo.html#search-console",
+    "title": "SEO & Site Build",
+    "section": "Search Console",
+    "text": "Search Console\n\nGAP: Google Search Console. Go to search.google.com/search-console, add a URL prefix property for https://espinacecilia-design.github.io/portfolio/, verify it with the Google Analytics method (it uses the GA4 tag you already installed), then submit sitemap.xml under Sitemaps. Screenshot the “Success” status, save it as images/analytics/search-console.png and replace this box with: ![Search Console sitemap submitted](../images/analytics/search-console.png){fig-alt=\"Google Search Console showing the sitemap submitted successfully\"}"
+  },
+  {
+    "objectID": "analytics/seo.html#keywords-im-targeting",
+    "href": "analytics/seo.html#keywords-im-targeting",
+    "title": "SEO & Site Build",
+    "section": "Keywords I’m Targeting",
+    "text": "Keywords I’m Targeting\n\n\n\n\n\n\n\nKeyword theme\nWhere it appears\n\n\n\n\nCecilia Espina digital marketing\nHome title, every page title\n\n\nContent creator / social media coordinator Los Angeles\nHome, Digital Marketing\n\n\nGA4, BigQuery SQL, marketing analytics\nMarketing Analytics, Talk\n\n\nShopify, Google Merchant Center\nDigital Marketing (Ecommerce)"
+  },
+  {
+    "objectID": "analytics/traffic-report.html",
+    "href": "analytics/traffic-report.html",
+    "title": "Website Traffic Report",
+    "section": "",
+    "text": "Reporting window: [GAP: e.g., Dec 11 – Dec 18, 2026] · Source: Google Analytics 4, property “Cecilia Espina Portfolio”"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#snapshot",
+    "href": "analytics/traffic-report.html#snapshot",
+    "title": "Website Traffic Report",
+    "section": "Snapshot",
+    "text": "Snapshot\n\n\n—Users\n\n\n—Sessions\n\n\n—Engagement rate\n\n\n—Avg. engagement time\n\n\n\nGAP: Reports snapshot screenshot. In GA4, go to Reports → Reports snapshot, set the date range, and screenshot the top cards. Save as images/analytics/ga4-snapshot.png, then replace this box with: ![GA4 reports snapshot for the portfolio](../images/analytics/ga4-snapshot.png){fig-alt=\"GA4 reports snapshot showing users, sessions and engagement for the portfolio site\"}"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#how-visitors-find-me",
+    "href": "analytics/traffic-report.html#how-visitors-find-me",
+    "title": "Website Traffic Report",
+    "section": "How Visitors Find Me",
+    "text": "How Visitors Find Me\n\nGAP: Traffic acquisition screenshot. Reports → Acquisition → Traffic acquisition, primary dimension Session source / medium. Save as images/analytics/ga4-acquisition.png, then replace this box with: ![GA4 traffic acquisition by source and medium](../images/analytics/ga4-acquisition.png){fig-alt=\"GA4 traffic acquisition table by session source and medium\"}\n\n\n\n\nSource / medium\nSessions\nEngaged sessions\n\n\n\n\nlinkedin / social\n—\n—\n\n\ntiktok / social\n—\n—\n\n\nresume / pdf\n—\n—\n\n\n(direct) / (none)\n—\n—\n\n\n\nTakeaway: [GAP: one sentence, e.g., “LinkedIn drove the most sessions, but TikTok visitors stayed longer, so I’ll pin the portfolio link in my TikTok bio.”]\n\nMy UTM links\nI tag every link I share so GA4 can tell me which channel actually sends people. It’s the same campaign tracking I’d set up for a brand.\n\n\n\n\n\n\n\nWhere I shared it\nLink\n\n\n\n\nLinkedIn profile & posts\nhttps://espinacecilia-design.github.io/portfolio/?utm_source=linkedin&utm_medium=social&utm_campaign=portfolio_launch\n\n\nTikTok bio\nhttps://espinacecilia-design.github.io/portfolio/?utm_source=tiktok&utm_medium=social&utm_campaign=portfolio_launch\n\n\nResume PDF\nhttps://espinacecilia-design.github.io/portfolio/?utm_source=resume&utm_medium=pdf&utm_campaign=job_search\n\n\nJob applications\nhttps://espinacecilia-design.github.io/portfolio/?utm_source=application&utm_medium=referral&utm_campaign=job_search"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#what-visitors-read",
+    "href": "analytics/traffic-report.html#what-visitors-read",
+    "title": "Website Traffic Report",
+    "section": "What Visitors Read",
+    "text": "What Visitors Read\n\nGAP: Pages and screens screenshot. Reports → Engagement → Pages and screens, showing views and average engagement time per page. Save as images/analytics/ga4-pages.png, then replace this box with: ![GA4 pages and screens report](../images/analytics/ga4-pages.png){fig-alt=\"GA4 pages and screens report showing views per portfolio page\"}\n\n\n\n\nPage\nViews\nAvg. engagement time\n\n\n\n\nHome\n—\n—\n\n\nDigital Marketing\n—\n—\n\n\nMarketing Analytics\n—\n—\n\n\nResume\n—\n—\n\n\nTalk: Scroll to Store\n—\n—\n\n\n\nTakeaway: [GAP: e.g., “Digital Marketing gets the most time on page, which confirms content work is what visitors come for.”]"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#devices",
+    "href": "analytics/traffic-report.html#devices",
+    "title": "Website Traffic Report",
+    "section": "Devices",
+    "text": "Devices\n\nGAP: Tech overview screenshot. Reports → Tech → Tech overview, device category card. Save as images/analytics/ga4-devices.png, then replace this box with: ![GA4 device category breakdown](../images/analytics/ga4-devices.png){fig-alt=\"GA4 device category chart for portfolio visitors\"}\n\nTakeaway: [GAP: e.g., “About half of visits are on mobile, so I checked that every page reads well on a phone.”]"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#realtime-proof",
+    "href": "analytics/traffic-report.html#realtime-proof",
+    "title": "Website Traffic Report",
+    "section": "Realtime Proof",
+    "text": "Realtime Proof\n\nGAP (optional, great for the video): open Reports → Realtime while a friend visits the site, and screenshot the map and the “Users in last 30 minutes” card. Save as images/analytics/ga4-realtime.png, then replace this box with: ![GA4 realtime report](../images/analytics/ga4-realtime.png){fig-alt=\"GA4 realtime report showing active users on the portfolio\"}"
+  },
+  {
+    "objectID": "analytics/traffic-report.html#what-ill-do-next",
+    "href": "analytics/traffic-report.html#what-ill-do-next",
+    "title": "Website Traffic Report",
+    "section": "What I’ll Do Next",
+    "text": "What I’ll Do Next\n[GAP: two or three bullets based on your data. Examples:]\n\nMove the strongest project higher on the page visitors land on most\nPost a TikTok “portfolio walkthrough” and compare its UTM traffic with LinkedIn’s\nSet up a GA4 key event for resume downloads to measure recruiter interest"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "\nEspina\n",
+    "section": "",
+    "text": "Digital Marketing · Content & Social Media\n\n\nCecilia\n\n\n\nI make short-form content people watch to the end, and I can tell you why they did.\n\n\nMS Digital Marketing candidate at Cal Poly Pomona with a psychology degree, beauty-retail experience and an analytics toolkit (GA4, SQL, R). Bilingual in English and Spanish, based in Los Angeles.\n\nSee my marketing work Download resume (PDF)"
+  },
+  {
+    "objectID": "index.html#who-i-am",
+    "href": "index.html#who-i-am",
+    "title": "\nEspina\n",
+    "section": "Who I Am",
+    "text": "Who I Am\nI’m a digital marketing coordinator in the making. My psychology degree shapes how I work: I care as much about why someone chooses a brand as I do about how the campaign looks. I learned that on the sales floor at Sally Beauty, watching shoppers discover, compare and pick products at the shelf, and I use it every time I script a hook or plan a content calendar.\nToday I create short-form content on TikTok, build Shopify storefronts and product feeds, and analyze audience data in GA4, BigQuery and R as part of my MS in Digital Marketing at Cal Poly Pomona."
+  },
+  {
+    "objectID": "index.html#what-im-looking-for",
+    "href": "index.html#what-im-looking-for",
+    "title": "\nEspina\n",
+    "section": "What I’m Looking For",
+    "text": "What I’m Looking For\nA coordinator-level role in Los Angeles where strategy, content and audience engagement meet, ideally at a beauty, lifestyle, entertainment or music brand. I’m happiest when I can plan the content, make it, and then read the numbers to make the next post better."
+  },
+  {
+    "objectID": "index.html#what-i-bring",
+    "href": "index.html#what-i-bring",
+    "title": "\nEspina\n",
+    "section": "What I Bring",
+    "text": "What I Bring\n\n\n\nContent that stops the scroll\n\n\nShooting, editing and captioning short-form video in CapCut, with text-overlay hooks and posting rhythms built for the For You Page.\n\n\n\n\nSocial strategy\n\n\nChannel plans, content pillars, branded events and 12-month content calendars, like the one I led for a downtown LA golf studio.\n\n\n\n\nEcommerce know-how\n\n\nShopify storefronts, Google Merchant Center product feeds and Shopping-ad title optimization.\n\n\n\n\nMy edge: analytics\n\n\nGA4 + BigQuery SQL, survey research in Qualtrics, and statistics in R, so my creative choices come with evidence."
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "\nEspina\n",
+    "section": "Featured Work",
+    "text": "Featured Work\n\n\n\n\n\nContent Creation\n\n\n440K Views on TikTok\n\n\nShort-form lifestyle and local content, plus a hyperlocal East LA campaign that reached 82,500+ views on one video.\n\nRead the case study →\n\n\n\n\n\n\nSocial Strategy · Client\n\n\nGolf Performance Lab\n\n\nLed social strategy for a 12-month client plan: four platforms, five content pillars and seven branded events.\n\nSee the strategy →\n\n\n\n\n\n\nAnalytics\n\n\nGA4 + BigQuery SQL Pack\n\n\nEight SQL queries on GA4 ecommerce events, from Black Friday top purchases to a purchase funnel.\n\nSee all analytics work →"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "\nEspina\n",
+    "section": "Education",
+    "text": "Education\n\n\n\nDegree\nSchool\nYear\n\n\n\n\nM.S. Digital Marketing\nCal Poly Pomona\nExpected 2028\n\n\nB.A. Psychology\nCal Poly Pomona\n2022"
+  },
+  {
+    "objectID": "index.html#certifications",
+    "href": "index.html#certifications",
+    "title": "\nEspina\n",
+    "section": "Certifications",
+    "text": "Certifications\nEvery certification links to its verification page.\n\n\nGoogleGoogle Ads Search\n\n\nGoogleAI-Powered Shopping Ads\n\n\nGoogleGoogle Analytics\n\n\nHubSpotInbound Marketing\n\n\nHubSpotInbound Marketing Optimization\n\n\nHubSpotEmail Marketing\n\n\nHubSpotDigital Advertising\n\n\nHubSpotHubSpot Reporting\n\n\nAMA × LinkedInGenerative AI for Marketing (Professional Certificate)\n\n\nLinkedIn LearningData Analytics with BigQuery & Looker Studio\n\n\nLinkedIn LearningExcel PivotTables & PivotCharts\n\n\nDataCampIntermediate SQL\n\n\nDataCampIntroduction to BigQuery"
+  },
+  {
+    "objectID": "index.html#tools-i-use",
+    "href": "index.html#tools-i-use",
+    "title": "\nEspina\n",
+    "section": "Tools I Use",
+    "text": "Tools I Use\nCapCutCanvaTikTokInstagramHubSpotShopifyGoogle Merchant CenterGoogle AdsGA4BigQuery (SQL)Looker StudioQualtricsR & QuartoExcelGoogle WorkspaceMicrosoft 365\n\n\n\nLet’s work together\n\n\nHiring for content, social or marketing coordination?\n\n\nI’d love to hear about your team and the audience you’re trying to reach.\n\nEmail me Connect on LinkedIn"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "440K+views in 12 months\n\n\n78.6%of views from the For You Page\n\n\n58.3Klikes\n\n\n4Kshares"
+  },
+  {
+    "objectID": "digital-marketing.html#content",
+    "href": "digital-marketing.html#content",
+    "title": "Digital Marketing",
+    "section": "Content Creation",
+    "text": "Content Creation\n\nIndependent Content Creator · TikTok · 2025 to present\n\nI shoot, edit and post short-form travel and lifestyle videos, from a coffee-shop spotlight in East LA to a Halloween piece on Disneyland’s Haunted Mansion. Over the past 12 months my content earned 440,000+ views with a ~15% engagement rate: 58,300 likes, 3,300 comments and 4,000 shares. Almost four out of five views (78.6%) came from the For You Page, which means the algorithm was pushing my videos to people who didn’t already follow me.\n\n\n \n\n\nCase study: a hyperlocal campaign to find a lost pet\nThe goal. Reach as many East LA and Boyle Heights neighbors as possible, fast, so someone would recognize a lost pet.\nWhat I did.\n\nOpened every video with a text-overlay hook so the message landed even with the sound off\nKept a pinned post at the top of my profile as the single source of truth\nPosted regular updates, which gave returning viewers a reason to come back and share again\n\nThe result. The top video reached 82,500+ views, far more than a neighborhood flyer could. It showed me how a clear hook, a single call to action and a steady update rhythm turn viewers into active sharers.\n\nSkills: short-form scripting, CapCut editing, community engagement, local SEO thinking for social\nWatch on TikTok\n\n\n\nHow I read my numbers\n\n\n\n\n\n\n\n\nMetric\nValue\nWhat it tells me\n\n\n\n\nViews (12 months)\n440,000+\nReach: the content travels beyond my followers\n\n\nFor You Page share\n78.6%\nDiscovery: the algorithm rewards the hooks and watch time\n\n\nEngagement rate\n~15%\nResonance: (58.3K likes + 3.3K comments + 4K shares) ÷ 440K views\n\n\nShares\n4,000\nAdvocacy: viewers passed the content on to someone else"
+  },
+  {
+    "objectID": "digital-marketing.html#social",
+    "href": "digital-marketing.html#social",
+    "title": "Digital Marketing",
+    "section": "Social Media Strategy",
+    "text": "Social Media Strategy\n\n\n\nClient project · IBM 6010 · 2026\n\n\nGolf Performance Lab: 12-month digital marketing plan\nGolf Performance Lab is a tech-driven golf training studio in downtown Los Angeles. The client wanted more awareness, more converted leads and more returning clients. Our team built a four-part, 12-month digital marketing plan.\n\nMy role: Social Media Strategy lead. I designed a four-platform channel plan, five content pillars, posts timed to the pro golf calendar, seven branded events (Women’s Swing Lab, USC Student Night, Data Challenge) and a full 12-month content calendar, then presented the strategy to my class.\n\nSocial strategyContent pillarsContent calendarEvent marketingPresenting\n\n\n\n\n\n\nGolf Performance Lab section of Cecilia’s portfolio deck"
+  },
+  {
+    "objectID": "digital-marketing.html#capstone",
+    "href": "digital-marketing.html#capstone",
+    "title": "Digital Marketing",
+    "section": "Digital Loyalty Program (Capstone)",
+    "text": "Digital Loyalty Program (Capstone)\n\n\n\n\n\nCapstone section of Cecilia’s portfolio deck for the Cal Poly Pomona Farm Store\n\n\n\n\n\nMS Capstone · Cal Poly Pomona Farm Store · in progress\n\n\nReplacing a paper punch card with a digital loyalty program\nA five-person capstone team is building an operational digital system for a real campus farm store: an online storefront, sales dashboards, SEO and Shopping ads, and a digital loyalty program.\n\nMy role: Digital Loyalty Program lead. I reviewed the research on loyalty-program adoption, built the research framework and designed a Qualtrics survey that measures whether customers find the program useful and easy, whether they trust it with their data, and whether they intend to use it.\n\nNext step: prepare and analyze the response data in R to guide the rollout.\nLoyalty marketingSurvey designQualtricsRZotero"
+  },
+  {
+    "objectID": "digital-marketing.html#ecommerce",
+    "href": "digital-marketing.html#ecommerce",
+    "title": "Digital Marketing",
+    "section": "Ecommerce",
+    "text": "Ecommerce\n\n\n\n\nRetail eCommerce · 2026\n\n\nCPP Farm Gifts\n\n\nA gift-basket ecommerce concept for the Cal Poly Pomona Farm Store. I built the Google Merchant Center product feed, optimized product titles for Shopping ads and designed a KPI dashboard for the store manager.\n\n\nShopifyMerchant CenterShopping adsKPI design\n\n\n\n\n\n\n\nShopify + AI site builders\n\n\nLittle Legs Pet Co.\n\n\nA dachshund-focused pet supply brand. I designed the Shopify homepage, an 8–10 SKU catalog and storefront CX improvements, and connected Google Merchant Center for Shopping ads. I then rebuilt the brand site with AI website tools, with input from a guest speaker in my program.\n\n\nShopifyCX designAI tools\n\nVisit the AI-built site →\n\n\n\n\n\n\n\n\n\nThe Shopify store was a practice store and was never publicly launched, so I documented it with a video walkthrough."
+  },
+  {
+    "objectID": "digital-marketing.html#retail-roots",
+    "href": "digital-marketing.html#retail-roots",
+    "title": "Digital Marketing",
+    "section": "Retail Roots",
+    "text": "Retail Roots\n\nSales Associate · Sally Beauty · 2019–2021\n\nBefore grad school I ran in-store promotions and planogram updates across cosmetics, hair and nail, and advised beauty shoppers every day. Watching people discover, compare and choose products at the shelf is still the lens I use for digital content: what makes someone stop, look closer and pick this one?"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF Email me"
+  },
+  {
+    "objectID": "resume.html#at-a-glance",
+    "href": "resume.html#at-a-glance",
+    "title": "Resume",
+    "section": "At a Glance",
+    "text": "At a Glance\nSummary. Digital marketing graduate student with a psychology background and a focus on why people choose the brands they do. Experienced in short-form content (440,000+ views, ~15% engagement), ecommerce (Shopify, Merchant Center) and analytics (GA4, SQL, Excel). Beauty-retail experience at Sally Beauty; bilingual in English and Spanish.\n\n\n\n\n\n\n\n\nRole\nOrganization\nYears\n\n\n\n\nIndependent Content Creator\nTikTok\n2025 – Present\n\n\nAssistant Teacher\nArts in Action Elementary School\n2023 – Present\n\n\nHousing Specialist\nPacific Clinics\n2022 – 2023\n\n\nSales Associate\nSally Beauty\n2019 – 2021"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "Creative instinct gets a post made. Data tells you which post to make next. These projects show how I go from a business question to a query or model, and then to a plain-language recommendation a marketing team can act on. Each card opens the full report I published with Quarto."
+  },
+  {
+    "objectID": "marketing-analytics.html#web",
+    "href": "marketing-analytics.html#web",
+    "title": "Marketing Analytics",
+    "section": "Web & Ecommerce Analytics",
+    "text": "Web & Ecommerce Analytics\n\n\n\n\nGA4 · BigQuery · SQL\nGA4 + BigQuery SQL Pack\nEight queries on Google Merchandise Store GA4 event data: daily mobile page views, Black Friday top purchases, revenue by device, engagement time, a multi-CTE purchase funnel and a conversion-rate join. Each query comes with the business question it answers.\nUNNESTCTEsJOINs_TABLE_SUFFIX\nOpen the report →\n\n\n\n\n\nBigQuery · DataCamp\nIntroduction to BigQuery\nCourse-completion evidence and my learning notes on BigQuery architecture, data types, query writing and cost optimization, the foundation for the GA4 work.\nOpen the notes →"
+  },
+  {
+    "objectID": "marketing-analytics.html#survey",
+    "href": "marketing-analytics.html#survey",
+    "title": "Marketing Analytics",
+    "section": "Consumer & Survey Research",
+    "text": "Consumer & Survey Research\nThe Case 31 series uses a real member survey from the Employees Federal Credit Union (EFCU) to explain why members weren’t borrowing. I took it from raw SPSS file to final insights. It’s the same workflow I’m now using for my capstone loyalty-program survey.\n\n\n\n\nStep 1 · Data preparation\nCleaning a 40-Question Survey\nImported the SPSS file, repaired labels, recoded \"no opinion\" answers, reverse-coded items and saved an analysis-ready file.\nOpen the report →\n\n\n\n\n\nStep 2 · Measurement\nReliability & Factor Analysis\nChecked whether multi-item scales hold together (KMO, Bartlett's test, Cronbach's α) before combining them into composite scores.\nOpen the report →\n\n\n\n\n\nStep 3 · Hypothesis tests\nGroup Differences (H1–H2)\nOne-way ANOVA and a paired t-test, presented as an insight-first Revealjs slide deck.\nOpen the slides →\n\n\n\n\n\nStep 4 · Drivers analysis\nWhat Drives Member Attitudes? (H5)\nA multiple regression testing which factors drive members' attitude toward the credit union's operational efficiency.\nOpen the slides →\n\n\n\n\n\nStep 5 · Confirmatory factor analysis\nMeasurement Model (CFA in lavaan)\nTested whether survey items measure what they claim. One construct held up, and one didn't, so I recommended re-specifying it rather than forcing a weak model.\nOpen the report →\n\n\n\n\n\nSurvey design · Field research\nConsumer Panel Experience\nI joined consumer panels like YouGov as a respondent and documented confusing survey questions and what they taught me about designing better surveys.\nOpen the report →"
+  },
+  {
+    "objectID": "marketing-analytics.html#analytics-toolkit",
+    "href": "marketing-analytics.html#analytics-toolkit",
+    "title": "Marketing Analytics",
+    "section": "Analytics Toolkit",
+    "text": "Analytics Toolkit\nGA4BigQuery SQLLooker StudioR (tidyverse, lavaan)QuartoQualtricsSPSS dataExcel PivotTablesHubSpot ReportingGitHub\n\n\n\n\n\n\nTipWhy this matters for a content role\n\n\n\nThe same habits I use in these reports, like defining the metric first, checking the data and leading with the takeaway, are how I’d report on a brand’s social channels every week."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#section",
+    "href": "slides/scroll-to-store.html#section",
+    "title": "Cecilia Espina",
+    "section": "",
+    "text": "Cecilia Espina presents\nScroll to Store\nHow I turn attention into action, and how I prove it with data\n\n\n\n\nHi, I’m Cecilia Espina. This talk is about the path from someone scrolling past your brand to someone buying from it, and how I use both content and data to move people along it."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#every-brand-is-fighting-for-a-thumb",
+    "href": "slides/scroll-to-store.html#every-brand-is-fighting-for-a-thumb",
+    "title": "Cecilia Espina",
+    "section": "Every brand is fighting for a thumb",
+    "text": "Every brand is fighting for a thumb\n\nAttentionWill they stop scrolling? EngagementWill they like, comment or share? ActionWill they visit, sign up or buy?\n\n\nMy job: design for each step, then measure whether it worked.\n\n\nI think about marketing as three questions. Will they stop? Will they engage? Will they act? Content wins the first two. Analytics tells you whether you’re actually winning the third."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#why-i-think-this-way",
+    "href": "slides/scroll-to-store.html#why-i-think-this-way",
+    "title": "Cecilia Espina",
+    "section": "Why I think this way",
+    "text": "Why I think this way\n\n\n\n\n🧠 Psychology B.A.: why people choose\n💄 Sally Beauty: how shoppers pick at the shelf\n🎬 TikTok creator: what makes people stop\n📊 MS Digital Marketing: GA4, SQL, R\n\n\n\n\n“I’m as curious about why someone chooses a brand as I am about what the campaign looks like.”\n\n\n\nMy background is a mix: psychology, beauty retail, creating content myself, and now graduate analytics training. That combination is what this talk is built on."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#the-challenge",
+    "href": "slides/scroll-to-store.html#the-challenge",
+    "title": "Cecilia Espina",
+    "section": "The challenge",
+    "text": "The challenge\n\n\nA lost pet in East LA and Boyle Heights, and a need to reach as many neighbors as possible, fast.\n\nA paper flyer reaches one block\nA group chat reaches people you already know\nThe For You Page reaches strangers nearby\n\n\n\n\n\nHere’s the situation. A pet went missing in East LA. Flyers and group chats only reach people you already know. TikTok’s For You Page can put a video in front of strangers in the neighborhood, and those are exactly the people who might have seen the pet."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#the-playbook",
+    "href": "slides/scroll-to-store.html#the-playbook",
+    "title": "Cecilia Espina",
+    "section": "The playbook",
+    "text": "The playbook\n\n\n01\nHook in the first second\nText overlays so the message lands with the sound off.\n\n\n02\nOne source of truth\nA pinned post that every new viewer finds first.\n\n\n03\nA reason to come back\nRegular updates turned viewers into repeat sharers.\n\n\n\nThree moves. First, a text-overlay hook, because most people scroll with the sound off. Second, a pinned post as the single source of truth. Third, regular updates, which gave people a reason to come back and share again."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#the-results",
+    "href": "slides/scroll-to-store.html#the-results",
+    "title": "Cecilia Espina",
+    "section": "The results",
+    "text": "The results\n\n82.5K+ views on the top campaign video"
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#the-results-1",
+    "href": "slides/scroll-to-store.html#the-results-1",
+    "title": "Cecilia Espina",
+    "section": "The results",
+    "text": "The results\n\n\n82.5K+ top campaign video\n\n\n440K+ views across 12 months\n\n\n~15% engagement rate\n\n\n\nThe top campaign video reached more than 82,500 views. Across the year, my content earned more than 440,000 views at roughly a 15% engagement rate."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#where-the-engagement-came-from",
+    "href": "slides/scroll-to-store.html#where-the-engagement-came-from",
+    "title": "Cecilia Espina",
+    "section": "Where the engagement came from",
+    "text": "Where the engagement came from\n\n\nLikes 58,300\n\n\nShares 4,000\n\n\nComments 3,300\n\n\n\n(58.3K + 4K + 3.3K) ÷ 440K views ≈ 15% engagement. And 4,000 shares means viewers did the distribution for me.\n\n\nBreaking it down: mostly likes, but the number I care about is shares. Four thousand shares means viewers were actively passing the content along. For a campaign like this, sharing is the whole point."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#who-saw-it",
+    "href": "slides/scroll-to-store.html#who-saw-it",
+    "title": "Cecilia Espina",
+    "section": "Who saw it",
+    "text": "Who saw it\n\n\n\n78.6%\n\n\nof all views came from the For You Page\nMost viewers didn’t follow me. The algorithm pushed the videos to new people because the hooks held attention.\n\nLesson for brands: reach is earned by watch time, not follower count.\n\n\n\nSeventy-eight point six percent of views came from the For You Page, so most people who saw these videos didn’t follow me. That’s the lesson I’d bring to any brand: reach is earned by holding attention."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#following-shoppers-into-the-store",
+    "href": "slides/scroll-to-store.html#following-shoppers-into-the-store",
+    "title": "Cecilia Espina",
+    "section": "Following shoppers into the store",
+    "text": "Following shoppers into the store\nGA4 ecommerce events in BigQuery, Google Merchandise Store, December 2020\nWITH session_events AS (\n  SELECT user_pseudo_id,\n    (SELECT value.int_value FROM UNNEST(event_params)\n      WHERE key = 'ga_session_id') AS ga_session_id, event_name\n  FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\n  WHERE _TABLE_SUFFIX BETWEEN '20201201' AND '20201231'\n),\nsession_flags AS (\n  SELECT CONCAT(user_pseudo_id, '-', CAST(ga_session_id AS STRING)) AS session_key,\n    LOGICAL_OR(event_name = 'view_item')      AS viewed_item,\n    LOGICAL_OR(event_name = 'add_to_cart')    AS added_to_cart,\n    LOGICAL_OR(event_name = 'purchase')       AS purchased\n  FROM session_events GROUP BY session_key\n)\nSELECT\n  COUNTIF(viewed_item)   AS view_item_sessions,\n  COUNTIF(added_to_cart) AS add_to_cart_sessions,\n  COUNTIF(purchased)     AS purchase_sessions\nFROM session_flags;\n\nContent gets people to the store, but what happens next? This is a shortened version of a query from my GA4 SQL Pack. It unnests the session ID from GA4’s event parameters, collapses events to one row per session, and counts how many sessions reach each step of the funnel."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#the-funnel-it-revealed",
+    "href": "slides/scroll-to-store.html#the-funnel-it-revealed",
+    "title": "Cecilia Espina",
+    "section": "The funnel it revealed",
+    "text": "The funnel it revealed\n\nSessions131,793 Viewed an item27,976 Added to cart8,450 · 30.2% Began checkout4,362 · 51.6% Purchased2,116 · 48.5%\n\nBar widths are not to scale; percentages are step-to-step conversion.\n\nThe biggest leak is view → cart. That’s a content problem as much as a pricing one: better product video, reviews and hooks.\n\n\nOut of about 132 thousand sessions, roughly 28 thousand viewed a product, and only 30 percent of those added to cart. That’s the biggest drop. As a content marketer, that’s where I’d focus: product videos, creator reviews and stronger hooks on the product page."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#how-id-apply-this-for-your-brand",
+    "href": "slides/scroll-to-store.html#how-id-apply-this-for-your-brand",
+    "title": "Cecilia Espina",
+    "section": "How I’d apply this for your brand",
+    "text": "How I’d apply this for your brand\n\n\n\nWeek 1–2\nHook testing. 3 openings per idea, sound-off first.\n\n\n\nWeek 3\nDouble down. Scale what wins on watch time and shares.\n\n\n\nWeek 4\nClose the loop. UTM links + GA4 funnel to see who bought.\n\n\n\nHere’s how I’d put this to work at a beauty, lifestyle or entertainment brand. Test hooks first, scale what earns watch time and shares, then tag links with UTMs so GA4 shows which content actually drives purchases."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#behind-these-slides",
+    "href": "slides/scroll-to-store.html#behind-these-slides",
+    "title": "Cecilia Espina",
+    "section": "Behind these slides",
+    "text": "Behind these slides\n\n\n\nCustom SCSS theme that matches my portfolio brand\nSelf-hosted Bebas Neue, Allura & Inter fonts\nAuto-animate on the results slides\nFragments to pace the story\nLine-highlighted SQL with an accessible color scheme\nCSS-only charts: the bars, donut and funnel are plain HTML\nSpeaker notes (press S)\n\n\n// scroll-theme.scss\n$espresso: #3b322b;\n$cream:    #efe3cc;\n$rust:     #9a5a32;\n\n.funnel .f {\n  width: var(--w);\n  background: $rust;\n}\n\n\nA quick look at how the deck is built. It’s a Quarto Revealjs presentation with my own SCSS theme in the same colors and fonts as my portfolio. The charts are pure CSS driven by a width variable, so there are no images to go blurry. Press S to see speaker notes."
+  },
+  {
+    "objectID": "slides/scroll-to-store.html#section-1",
+    "href": "slides/scroll-to-store.html#section-1",
+    "title": "Cecilia Espina",
+    "section": "",
+    "text": "Thank you\nLet’s make something people stop scrolling for.\nespinacecilia@gmail.com LinkedIn Portfolio\n\nThanks for watching. You can reach me by email or LinkedIn, and everything I mentioned is on my portfolio site."
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Scroll to Store",
+    "section": "",
+    "text": "Click inside the slides and use the arrow keys to move through them. Press F for full screen, S for speaker notes and M for the menu.\nOpen the slides in a new tab View the source code"
+  },
+  {
+    "objectID": "presentation.html#what-the-talk-covers",
+    "href": "presentation.html#what-the-talk-covers",
+    "title": "Scroll to Store",
+    "section": "What the Talk Covers",
+    "text": "What the Talk Covers\n\nThe framework: attention → engagement → action\nCase study: a hyperlocal TikTok campaign that reached 82,500+ views\nThe numbers: 440K+ views, ~15% engagement, 78.6% of views from the For You Page\nThe analytics edge: a GA4 + BigQuery purchase funnel and where shoppers drop off\nApplication: a 30-day test-and-measure plan for a brand"
+  },
+  {
+    "objectID": "presentation.html#how-i-styled-the-slides",
+    "href": "presentation.html#how-i-styled-the-slides",
+    "title": "Scroll to Store",
+    "section": "How I Styled the Slides",
+    "text": "How I Styled the Slides\n\n\n\n\n\n\n\nTechnique\nWhere to see it\n\n\n\n\nCustom SCSS theme (scroll-theme.scss) in my portfolio’s espresso, cream and rust palette\nEvery slide\n\n\nSelf-hosted Bebas Neue, Allura and Inter fonts\nTitles, section dividers, body\n\n\nTextured backgrounds and per-slide background colors\nCover, dark slides, section dividers\n\n\nAuto-animate transitions\n“The results,” slides 7 → 8\n\n\nFragments to pace the story\nPlaybook, bar chart, funnel\n\n\nLine-by-line code highlighting\nSQL query slide\n\n\nCharts built with plain HTML + CSS variables (no images)\nBar chart, donut, funnel\n\n\nSpeaker notes, slide menu, progress bar, slide numbers\nPress S and M"
+  },
+  {
+    "objectID": "analytics/ga4-setup.html",
+    "href": "analytics/ga4-setup.html",
+    "title": "How I Track This Site",
+    "section": "",
+    "text": "Measuring this site is part of the portfolio. Here’s exactly how I set up tracking, the same way I would for a brand’s website."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#create-the-ga4-property",
+    "href": "analytics/ga4-setup.html#create-the-ga4-property",
+    "title": "How I Track This Site",
+    "section": "1. Create the GA4 property",
+    "text": "1. Create the GA4 property\nIn Google Analytics, go to Admin → Create → Property. I named it “Cecilia Espina Portfolio,” set the time zone to Pacific Time and the currency to USD."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#add-a-web-data-stream",
+    "href": "analytics/ga4-setup.html#add-a-web-data-stream",
+    "title": "How I Track This Site",
+    "section": "2. Add a web data stream",
+    "text": "2. Add a web data stream\nUnder Admin → Data streams → Add stream → Web, I entered the site URL:\nhttps://espinacecilia-design.github.io/portfolio/\nGA4 then gives a Measurement ID in the format G-XXXXXXXXXX."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#connect-it-to-quarto",
+    "href": "analytics/ga4-setup.html#connect-it-to-quarto",
+    "title": "How I Track This Site",
+    "section": "3. Connect it to Quarto",
+    "text": "3. Connect it to Quarto\nQuarto has GA4 built in. One line in _quarto.yml adds the tracking tag to every page:\nwebsite:\n  google-analytics: \"G-XXXXXXXXXX\"   # my Measurement ID\nAfter re-rendering and pushing to GitHub, every page loads the GA4 tag."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#turn-on-enhanced-measurement",
+    "href": "analytics/ga4-setup.html#turn-on-enhanced-measurement",
+    "title": "How I Track This Site",
+    "section": "4. Turn on enhanced measurement",
+    "text": "4. Turn on enhanced measurement\nIn the web stream settings, Enhanced measurement tracks these automatically, with no extra code:\n\nPage views for every portfolio page\nScrolls when a visitor reaches 90% of a page\nOutbound clicks, e.g., when someone opens one of my project reports or my LinkedIn\nFile downloads, e.g., my resume PDF"
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#tag-the-links-i-share",
+    "href": "analytics/ga4-setup.html#tag-the-links-i-share",
+    "title": "How I Track This Site",
+    "section": "5. Tag the links I share",
+    "text": "5. Tag the links I share\nEach link I share carries UTM parameters (utm_source, utm_medium, utm_campaign), so GA4’s Traffic acquisition report can separate LinkedIn, TikTok and resume visitors. The full list is on the Traffic Report page."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#verify-it-works",
+    "href": "analytics/ga4-setup.html#verify-it-works",
+    "title": "How I Track This Site",
+    "section": "6. Verify it works",
+    "text": "6. Verify it works\nI opened the site in a private browser window and checked Reports → Realtime in GA4. My visit appeared within a few seconds. Standard reports take 24–48 hours to fill in."
+  },
+  {
+    "objectID": "analytics/ga4-setup.html#track-what-matters-most",
+    "href": "analytics/ga4-setup.html#track-what-matters-most",
+    "title": "How I Track This Site",
+    "section": "7. Track what matters most",
+    "text": "7. Track what matters most\nIn Admin → Events, I marked file_download as a key event, so a resume download counts as a conversion. That’s the clearest signal that a recruiter is interested.\n\n\n\n\n\n\nTipPrivacy note\n\n\n\nGA4 collects anonymous usage data only. This site has no forms and collects no personal information."
+  }
+]

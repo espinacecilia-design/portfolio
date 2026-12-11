@@ -1,0 +1,110 @@
+---
+title: "Website Traffic Report"
+subtitle: "Who visits this portfolio, how they find it and what they read, measured with Google Analytics 4."
+pagetitle: "Portfolio Website Traffic Report (GA4) | Cecilia Espina"
+description: "Google Analytics 4 traffic report for Cecilia Espina's portfolio: users, sessions, traffic sources, top pages and devices, with takeaways."
+toc: true
+toc-title: "On this page"
+toc-location: right
+---
+
+<!--
+HOW TO FILL THIS PAGE (delete this comment when done)
+1. Finish the "How I Track This Site" page steps so GA4 is collecting data.
+2. Share your UTM links (table below) on LinkedIn, in your TikTok bio and with classmates.
+3. Wait 2–3 days. GA4's standard reports take 24–48 hours to fill in; Realtime works right away.
+4. Take the screenshots listed in each dashed box, save them in images/analytics/ with the file names shown,
+   then replace each dashed box with the image line given inside it.
+5. Replace every "—" with your number and rewrite each takeaway in your own words.
+-->
+
+::: {.callout-note appearance="simple"}
+**Reporting window:** [GAP: e.g., Dec 11 – Dec 18, 2026] · **Source:** Google Analytics 4, property "Cecilia Espina Portfolio"
+:::
+
+## Snapshot
+
+::: {.stat-row .kpi-empty}
+<div class="stat"><span class="num">—</span><span class="lbl">Users</span></div>
+<div class="stat"><span class="num">—</span><span class="lbl">Sessions</span></div>
+<div class="stat"><span class="num">—</span><span class="lbl">Engagement rate</span></div>
+<div class="stat"><span class="num">—</span><span class="lbl">Avg. engagement time</span></div>
+:::
+
+::: {.gap}
+**GAP: Reports snapshot screenshot.** In GA4, go to **Reports → Reports snapshot**, set the date range, and screenshot the top cards.
+Save as `images/analytics/ga4-snapshot.png`, then replace this box with:<br>
+`![GA4 reports snapshot for the portfolio](../images/analytics/ga4-snapshot.png){fig-alt="GA4 reports snapshot showing users, sessions and engagement for the portfolio site"}`
+:::
+
+## How Visitors Find Me
+
+::: {.gap}
+**GAP: Traffic acquisition screenshot.** **Reports → Acquisition → Traffic acquisition**, primary dimension **Session source / medium**.
+Save as `images/analytics/ga4-acquisition.png`, then replace this box with:<br>
+`![GA4 traffic acquisition by source and medium](../images/analytics/ga4-acquisition.png){fig-alt="GA4 traffic acquisition table by session source and medium"}`
+:::
+
+| Source / medium | Sessions | Engaged sessions |
+|---|---|---|
+| linkedin / social | — | — |
+| tiktok / social | — | — |
+| resume / pdf | — | — |
+| (direct) / (none) | — | — |
+
+**Takeaway:** [GAP: one sentence, e.g., "LinkedIn drove the most sessions, but TikTok visitors stayed longer, so I'll pin the portfolio link in my TikTok bio."]
+
+### My UTM links
+
+I tag every link I share so GA4 can tell me which channel actually sends people. It's the same campaign tracking I'd set up for a brand.
+
+| Where I shared it | Link |
+|---|---|
+| LinkedIn profile & posts | `https://espinacecilia-design.github.io/portfolio/?utm_source=linkedin&utm_medium=social&utm_campaign=portfolio_launch` |
+| TikTok bio | `https://espinacecilia-design.github.io/portfolio/?utm_source=tiktok&utm_medium=social&utm_campaign=portfolio_launch` |
+| Resume PDF | `https://espinacecilia-design.github.io/portfolio/?utm_source=resume&utm_medium=pdf&utm_campaign=job_search` |
+| Job applications | `https://espinacecilia-design.github.io/portfolio/?utm_source=application&utm_medium=referral&utm_campaign=job_search` |
+
+## What Visitors Read
+
+::: {.gap}
+**GAP: Pages and screens screenshot.** **Reports → Engagement → Pages and screens**, showing views and average engagement time per page.
+Save as `images/analytics/ga4-pages.png`, then replace this box with:<br>
+`![GA4 pages and screens report](../images/analytics/ga4-pages.png){fig-alt="GA4 pages and screens report showing views per portfolio page"}`
+:::
+
+| Page | Views | Avg. engagement time |
+|---|---|---|
+| Home | — | — |
+| Digital Marketing | — | — |
+| Marketing Analytics | — | — |
+| Resume | — | — |
+| Talk: Scroll to Store | — | — |
+
+**Takeaway:** [GAP: e.g., "Digital Marketing gets the most time on page, which confirms content work is what visitors come for."]
+
+## Devices
+
+::: {.gap}
+**GAP: Tech overview screenshot.** **Reports → Tech → Tech overview**, device category card.
+Save as `images/analytics/ga4-devices.png`, then replace this box with:<br>
+`![GA4 device category breakdown](../images/analytics/ga4-devices.png){fig-alt="GA4 device category chart for portfolio visitors"}`
+:::
+
+**Takeaway:** [GAP: e.g., "About half of visits are on mobile, so I checked that every page reads well on a phone."]
+
+## Realtime Proof
+
+::: {.gap}
+**GAP (optional, great for the video):** open **Reports → Realtime** while a friend visits the site, and screenshot the map and the "Users in last 30 minutes" card.
+Save as `images/analytics/ga4-realtime.png`, then replace this box with:<br>
+`![GA4 realtime report](../images/analytics/ga4-realtime.png){fig-alt="GA4 realtime report showing active users on the portfolio"}`
+:::
+
+## What I'll Do Next
+
+[GAP: two or three bullets based on your data. Examples:]
+
+- Move the strongest project higher on the page visitors land on most
+- Post a TikTok "portfolio walkthrough" and compare its UTM traffic with LinkedIn's
+- Set up a GA4 **key event** for resume downloads to measure recruiter interest

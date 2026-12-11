@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - images/
+    - fonts/
+    - robots.txt
+
+website:
+  title: "Cecilia Espina"
+  description: "Cecilia Espina is a Los Angeles digital marketer focused on short-form content, social strategy and audience engagement, backed by GA4, SQL and R analytics."
+  # GAP: if you name the repo something other than "portfolio", change this URL to match
+  site-url: "https://espinacecilia-design.github.io/portfolio/"
+  repo-url: "https://github.com/espinacecilia-design/portfolio"
+  favicon: images/favicon.png
+  # GAP: paste your GA4 Measurement ID here (format G-XXXXXXXXXX). See the "How I Track This Site" page.
+  google-analytics: "G-XXXXXXXXXX"
+  open-graph:
+    image: images/og-card.jpg
+  twitter-card: true
+  search: false
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    background: "#3b322b"
+    foreground: "#efe3cc"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - href: presentation.qmd
+        text: "Talk: Scroll to Store"
+      - text: Website Traffic Analytics
+        menu:
+          - href: analytics/traffic-report.qmd
+            text: Traffic Report
+          - href: analytics/ga4-setup.qmd
+            text: How I Track This Site
+          - href: analytics/seo.qmd
+            text: SEO & Site Build
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/espina-ceciliae/
+        aria-label: LinkedIn
+      - icon: tiktok
+        href: https://www.tiktok.com/@ceciliagabrielae
+        aria-label: TikTok
+      - icon: github
+        href: https://github.com/espinacecilia-design
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Cecilia Espina · Los Angeles, CA"
+    right: "Built with [Quarto](https://quarto.org) · Hosted on GitHub Pages"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    css: site.css
+    toc: false
+    lang: en
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false

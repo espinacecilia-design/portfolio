@@ -1,0 +1,133 @@
+---
+title: "Digital Marketing"
+subtitle: "Content creation, social strategy and ecommerce: the work I want to keep doing."
+pagetitle: "Digital Marketing Work | Content, Social Media & Ecommerce | Cecilia Espina"
+description: "Short-form content case studies (440K+ TikTok views), a client social media strategy, a digital loyalty program and Shopify ecommerce projects by Cecilia Espina."
+toc: true
+toc-title: "On this page"
+toc-location: right
+---
+
+::: {.stat-row}
+<div class="stat"><span class="num">440K+</span><span class="lbl">views in 12 months</span></div>
+<div class="stat"><span class="num">78.6%</span><span class="lbl">of views from the For You Page</span></div>
+<div class="stat"><span class="num">58.3K</span><span class="lbl">likes</span></div>
+<div class="stat"><span class="num">4K</span><span class="lbl">shares</span></div>
+:::
+
+## Content Creation {#content}
+
+<p class="eyebrow">Independent Content Creator · TikTok · 2025 to present</p>
+
+I shoot, edit and post short-form travel and lifestyle videos, from a coffee-shop spotlight in East LA to a Halloween piece on Disneyland's Haunted Mansion. Over the past 12 months my content earned **440,000+ views** with a **~15% engagement rate**: 58,300 likes, 3,300 comments and 4,000 shares. Almost four out of five views (78.6%) came from the For You Page, which means the algorithm was pushing my videos to people who didn't already follow me.
+
+::: {.case}
+:::: {.phone-pair}
+![Still from a short-form video spotlighting Lilly's Cafe in East Los Angeles](images/content-lillys-cafe.jpg){fig-alt="Still from a short-form video spotlighting Lilly's Cafe on East Cesar Chavez Avenue in East Los Angeles"}
+![Still from a short-form video of Disneyland's Haunted Mansion decorated for Halloween](images/content-haunted-mansion.jpg){fig-alt="Still from a short-form video of the Haunted Mansion at Disneyland with a Halloween scarecrow decoration"}
+::::
+
+:::: {}
+### Case study: a hyperlocal campaign to find a lost pet
+
+**The goal.** Reach as many East LA and Boyle Heights neighbors as possible, fast, so someone would recognize a lost pet.
+
+**What I did.**
+
+- Opened every video with a **text-overlay hook** so the message landed even with the sound off
+- Kept a **pinned post** at the top of my profile as the single source of truth
+- Posted **regular updates**, which gave returning viewers a reason to come back and share again
+
+**The result.** The top video reached **82,500+ views**, far more than a neighborhood flyer could. It showed me how a clear hook, a single call to action and a steady update rhythm turn viewers into active sharers.
+
+<!-- GAP (optional): add one line on how the story ended, e.g., "...and a neighbor's tip helped bring her home." Only add it if it's true. -->
+
+**Skills:** short-form scripting, CapCut editing, community engagement, local SEO thinking for social
+
+[Watch on TikTok](https://www.tiktok.com/@ceciliagabrielae){.btn-rust}
+::::
+:::
+
+#### How I read my numbers
+
+| Metric | Value | What it tells me |
+|---|---|---|
+| Views (12 months) | 440,000+ | Reach: the content travels beyond my followers |
+| For You Page share | 78.6% | Discovery: the algorithm rewards the hooks and watch time |
+| Engagement rate | ~15% | Resonance: (58.3K likes + 3.3K comments + 4K shares) ÷ 440K views |
+| Shares | 4,000 | Advocacy: viewers passed the content on to someone else |
+
+## Social Media Strategy {#social}
+
+::: {.case .reverse}
+:::: {}
+<p class="eyebrow">Client project · IBM 6010 · 2026</p>
+
+### Golf Performance Lab: 12-month digital marketing plan
+
+Golf Performance Lab is a tech-driven golf training studio in downtown Los Angeles. The client wanted more awareness, more converted leads and more returning clients. Our team built a four-part, 12-month digital marketing plan.
+
+<div class="role-box"><strong>My role: Social Media Strategy lead.</strong> I designed a four-platform channel plan, five content pillars, posts timed to the pro golf calendar, seven branded events (Women's Swing Lab, USC Student Night, Data Challenge) and a full 12-month content calendar, then presented the strategy to my class.</div>
+
+<span class="chip">Social strategy</span><span class="chip">Content pillars</span><span class="chip">Content calendar</span><span class="chip">Event marketing</span><span class="chip">Presenting</span>
+::::
+
+:::: {}
+![Golf Performance Lab section of Cecilia's portfolio deck](images/projects/golf-plan.jpg){fig-alt="Golf Performance Lab digital marketing plan summary with Cecilia's role as social media strategy lead"}
+::::
+:::
+
+## Digital Loyalty Program (Capstone) {#capstone}
+
+::: {.case}
+:::: {}
+![Capstone section of Cecilia's portfolio deck for the Cal Poly Pomona Farm Store](images/projects/capstone-plan.jpg){fig-alt="Cal Poly Pomona Farm Store omnichannel capstone summary"}
+::::
+
+:::: {}
+<p class="eyebrow">MS Capstone · Cal Poly Pomona Farm Store · in progress</p>
+
+### Replacing a paper punch card with a digital loyalty program
+
+A five-person capstone team is building an operational digital system for a real campus farm store: an online storefront, sales dashboards, SEO and Shopping ads, and a digital loyalty program.
+
+<div class="role-box"><strong>My role: Digital Loyalty Program lead.</strong> I reviewed the research on loyalty-program adoption, built the research framework and designed a Qualtrics survey that measures whether customers find the program useful and easy, whether they trust it with their data, and whether they intend to use it.</div>
+
+**Next step:** prepare and analyze the response data in R to guide the rollout.
+
+<span class="chip">Loyalty marketing</span><span class="chip">Survey design</span><span class="chip">Qualtrics</span><span class="chip">R</span><span class="chip">Zotero</span>
+::::
+:::
+
+## Ecommerce {#ecommerce}
+
+::: {.card-grid .two}
+<div class="pcard">
+<div class="pcard-body">
+<p class="eyebrow">Retail eCommerce · 2026</p>
+<h3>CPP Farm Gifts</h3>
+<p>A gift-basket ecommerce concept for the Cal Poly Pomona Farm Store. I built the <strong>Google Merchant Center product feed</strong>, optimized product titles for <strong>Shopping ads</strong> and designed a <strong>KPI dashboard</strong> for the store manager.</p>
+<p><span class="chip">Shopify</span><span class="chip">Merchant Center</span><span class="chip">Shopping ads</span><span class="chip">KPI design</span></p>
+</div></div>
+
+<div class="pcard">
+<img src="images/projects/little-legs-ai.jpg" alt="Homepage of the AI-built Little Legs Pet Co. website" loading="lazy">
+<div class="pcard-body">
+<p class="eyebrow">Shopify + AI site builders</p>
+<h3>Little Legs Pet Co.</h3>
+<p>A dachshund-focused pet supply brand. I designed the Shopify homepage, an 8–10 SKU catalog and storefront CX improvements, and connected Google Merchant Center for Shopping ads. I then rebuilt the brand site with AI website tools, with input from a guest speaker in my program.</p>
+<p><span class="chip">Shopify</span><span class="chip">CX design</span><span class="chip">AI tools</span></p>
+<a class="pcard-link" href="https://dynamic-platypus-966fd0.netlify.app/">Visit the AI-built site →</a>
+</div></div>
+:::
+
+::: {.callout-note appearance="simple"}
+The Shopify store was a practice store and was never publicly launched, so I documented it with a video walkthrough.
+<!-- GAP (optional): if your walkthrough video is on YouTube/Drive, add the link here: [Watch the walkthrough](URL) -->
+:::
+
+## Retail Roots
+
+<p class="eyebrow">Sales Associate · Sally Beauty · 2019–2021</p>
+
+Before grad school I ran in-store promotions and planogram updates across cosmetics, hair and nail, and advised beauty shoppers every day. Watching people discover, compare and choose products at the shelf is still the lens I use for digital content: **what makes someone stop, look closer and pick this one?**

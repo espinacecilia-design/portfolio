@@ -1,0 +1,72 @@
+---
+title: "SEO & Site Build"
+subtitle: "The design system and search optimization behind this portfolio."
+pagetitle: "SEO and Design System of Cecilia Espina's Portfolio Website"
+description: "How Cecilia Espina's Quarto portfolio is built for SEO and accessibility: page titles, meta descriptions, sitemap, Open Graph cards, alt text, and a custom SCSS design system."
+toc: true
+toc-title: "On this page"
+toc-location: right
+---
+
+## Who This Site Is For
+
+**Hiring managers and recruiters** at beauty, lifestyle, entertainment and music brands in Los Angeles who are filling **content, social media or marketing coordinator** roles. Every choice below is about helping that person answer one question in under a minute: *can she make content that works, and does she know how to measure it?*
+
+## Design Philosophy
+
+- **One personal brand.** The site uses the same espresso-and-cream palette, condensed display type and film-camera details as my Canva portfolio deck, so the deck, site and slides feel like one creator.
+- **Creative first, data close behind.** Content work leads the navigation; analytics sits right next to it as my differentiator.
+- **Show, then tell.** Each project leads with a visual and a number, then explains my role.
+- **Easy to scan.** Big numbers, short paragraphs, consistent project cards, and every project one click away.
+
+### Palette
+
+::: {.swatches}
+<div class="swatch"><div class="sw" style="background:#3b322b"></div><div class="meta">Espresso<br><code>#3b322b</code></div></div>
+<div class="swatch"><div class="sw" style="background:#efe3cc"></div><div class="meta">Cream<br><code>#efe3cc</code></div></div>
+<div class="swatch"><div class="sw" style="background:#9a5a32"></div><div class="meta">Rust (accent)<br><code>#9a5a32</code></div></div>
+<div class="swatch"><div class="sw" style="background:#d9c4a0"></div><div class="meta">Sand<br><code>#d9c4a0</code></div></div>
+<div class="swatch"><div class="sw" style="background:#f8f3ea"></div><div class="meta">Paper<br><code>#f8f3ea</code></div></div>
+:::
+
+### Type
+
+<p style="font-family:'Bebas Neue';font-size:2.6rem;line-height:1;margin:0;color:#3b322b;">Bebas Neue: headlines</p>
+<p style="font-family:'Allura';font-size:2.4rem;line-height:1.1;margin:0;color:#3b322b;">Allura: signature accents</p>
+<p style="font-family:'Inter';font-size:1.1rem;margin:0 0 1rem;">Inter: body text, chosen for readability on screens</p>
+
+### How it's built
+
+A Quarto website with a custom SCSS theme (`styles.scss`) layered on Bootstrap's Cosmo theme. The theme sets Sass variables (`$primary`, `$body-bg`, `$headings-font-family`) and adds reusable components: project cards, stat tiles, chips and dark hero bands. The slides use a matching Revealjs theme. All the source code is on [GitHub](https://github.com/espinacecilia-design/portfolio).
+
+## SEO Checklist
+
+::: {.check-list}
+- **Unique page titles** with my name and the page's topic (e.g., "Digital Marketing Work | Content, Social Media & Ecommerce")
+- **Meta descriptions** written for every page, under ~160 characters
+- **Descriptive URLs**: `/digital-marketing.html`, `/marketing-analytics.html`
+- **XML sitemap** generated automatically by Quarto from `site-url` (`/sitemap.xml`)
+- **robots.txt** that allows crawling and points to the sitemap
+- **Open Graph and Twitter cards**, so links shared on LinkedIn show my photo and title
+- **Alt text** on every image
+- **One H1 per page** and a logical H2/H3 heading order
+- **Fast pages:** compressed images, lazy loading and self-hosted fonts
+- **Mobile-friendly** responsive layout
+- **Internal links** between related pages, plus external links to every project report
+:::
+
+## Search Console
+
+::: {.gap}
+**GAP: Google Search Console.** Go to [search.google.com/search-console](https://search.google.com/search-console), add a **URL prefix** property for `https://espinacecilia-design.github.io/portfolio/`, verify it with the **Google Analytics** method (it uses the GA4 tag you already installed), then submit `sitemap.xml` under **Sitemaps**. Screenshot the "Success" status, save it as `images/analytics/search-console.png` and replace this box with:<br>
+`![Search Console sitemap submitted](../images/analytics/search-console.png){fig-alt="Google Search Console showing the sitemap submitted successfully"}`
+:::
+
+## Keywords I'm Targeting
+
+| Keyword theme | Where it appears |
+|---|---|
+| Cecilia Espina digital marketing | Home title, every page title |
+| Content creator / social media coordinator Los Angeles | Home, Digital Marketing |
+| GA4, BigQuery SQL, marketing analytics | Marketing Analytics, Talk |
+| Shopify, Google Merchant Center | Digital Marketing (Ecommerce) |
