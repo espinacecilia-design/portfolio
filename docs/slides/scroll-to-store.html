@@ -7,20 +7,26 @@
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bb1cd4028f63a369ab283e072cb7d572.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.25">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b1528b1cba7e9f63f59baa7408a6f56.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <title>Cecilia Espina – Scroll to Store | Cecilia Espina</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -95,16 +101,16 @@
     code span.vs { color: #008000; } /* VerbatimString */
     code span.wa { color: #696969; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-336a0a857d52046f1254d2aacb1f4afe.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-e7eb8b3ffa6fa3c8b9da1eaaab395a9f.css">
   <link rel="stylesheet" href="slide-fonts.css">
-  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-4HZ0P3BBH9"></script>
 
   <script type="text/javascript">
 
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX', { 'anonymize_ip': true});
+  gtag('config', 'G-4HZ0P3BBH9', { 'anonymize_ip': true});
   </script>
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -199,8 +205,10 @@
   </style>
 <meta property="og:title" content="Scroll to Store | Cecilia Espina">
 <meta property="og:description" content="A Revealjs talk by Cecilia Espina on short-form content strategy and the analytics behind it, from TikTok views to an ecommerce purchase funnel.">
-<meta property="og:image" content="https://espinacecilia-design.github.io/portfolio/slides/images/og-card.jpg">
+<meta property="og:image" content="https://espinacecilia-design.github.io/portfolio/images/og-card.jpg">
 <meta property="og:site_name" content="Cecilia Espina">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Scroll to Store | Cecilia Espina">
 <meta name="twitter:description" content="A Revealjs talk by Cecilia Espina on short-form content strategy and the analytics behind it, from TikTok views to an ecommerce purchase funnel.">
 <meta name="twitter:card" content="summary">
@@ -451,25 +459,25 @@
 <section id="following-shoppers-into-the-store" class="slide level2">
 <h2>Following shoppers into the store</h2>
 <p>GA4 ecommerce events in BigQuery, Google Merchandise Store, December 2020</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-code-line-numbers="|2-6|9-13|16-18"><pre class="sourceCode numberSource sql number-lines code-with-copy"><code class="sourceCode sql"><span id="cb1-1"><a></a><span class="kw">WITH</span> session_events <span class="kw">AS</span> (</span>
-<span id="cb1-2"><a></a>  <span class="kw">SELECT</span> user_pseudo_id,</span>
-<span id="cb1-3"><a></a>    (<span class="kw">SELECT</span> <span class="fu">value</span>.int_value <span class="kw">FROM</span> UNNEST(event_params)</span>
-<span id="cb1-4"><a></a>      <span class="kw">WHERE</span> <span class="kw">key</span> <span class="op">=</span> <span class="st">'ga_session_id'</span>) <span class="kw">AS</span> ga_session_id, event_name</span>
-<span id="cb1-5"><a></a>  <span class="kw">FROM</span> `bigquery<span class="op">-</span><span class="kw">public</span><span class="op">-</span><span class="kw">data</span>.ga4_obfuscated_sample_ecommerce.events_<span class="op">*</span>`</span>
-<span id="cb1-6"><a></a>  <span class="kw">WHERE</span> _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20201201'</span> <span class="kw">AND</span> <span class="st">'20201231'</span></span>
-<span id="cb1-7"><a></a>),</span>
-<span id="cb1-8"><a></a>session_flags <span class="kw">AS</span> (</span>
-<span id="cb1-9"><a></a>  <span class="kw">SELECT</span> <span class="fu">CONCAT</span>(user_pseudo_id, <span class="st">'-'</span>, <span class="fu">CAST</span>(ga_session_id <span class="kw">AS</span> STRING)) <span class="kw">AS</span> session_key,</span>
-<span id="cb1-10"><a></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'view_item'</span>)      <span class="kw">AS</span> viewed_item,</span>
-<span id="cb1-11"><a></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'add_to_cart'</span>)    <span class="kw">AS</span> added_to_cart,</span>
-<span id="cb1-12"><a></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'purchase'</span>)       <span class="kw">AS</span> purchased</span>
-<span id="cb1-13"><a></a>  <span class="kw">FROM</span> session_events <span class="kw">GROUP</span> <span class="kw">BY</span> session_key</span>
-<span id="cb1-14"><a></a>)</span>
-<span id="cb1-15"><a></a><span class="kw">SELECT</span></span>
-<span id="cb1-16"><a></a>  COUNTIF(viewed_item)   <span class="kw">AS</span> view_item_sessions,</span>
-<span id="cb1-17"><a></a>  COUNTIF(added_to_cart) <span class="kw">AS</span> add_to_cart_sessions,</span>
-<span id="cb1-18"><a></a>  COUNTIF(purchased)     <span class="kw">AS</span> purchase_sessions</span>
-<span id="cb1-19"><a></a><span class="kw">FROM</span> session_flags;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-code-line-numbers="|2-6|9-13|16-18"><pre class="sourceCode numberSource sql number-lines code-with-copy"><code class="sourceCode sql"><span id="cb1-1"><a aria-label="1"></a><span class="kw">WITH</span> session_events <span class="kw">AS</span> (</span>
+<span id="cb1-2"><a aria-label="2"></a>  <span class="kw">SELECT</span> user_pseudo_id,</span>
+<span id="cb1-3"><a aria-label="3"></a>    (<span class="kw">SELECT</span> <span class="fu">value</span>.int_value <span class="kw">FROM</span> UNNEST(event_params)</span>
+<span id="cb1-4"><a aria-label="4"></a>      <span class="kw">WHERE</span> <span class="kw">key</span> <span class="op">=</span> <span class="st">'ga_session_id'</span>) <span class="kw">AS</span> ga_session_id, event_name</span>
+<span id="cb1-5"><a aria-label="5"></a>  <span class="kw">FROM</span> `bigquery<span class="op">-</span><span class="kw">public</span><span class="op">-</span><span class="kw">data</span>.ga4_obfuscated_sample_ecommerce.events_<span class="op">*</span>`</span>
+<span id="cb1-6"><a aria-label="6"></a>  <span class="kw">WHERE</span> _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20201201'</span> <span class="kw">AND</span> <span class="st">'20201231'</span></span>
+<span id="cb1-7"><a aria-label="7"></a>),</span>
+<span id="cb1-8"><a aria-label="8"></a>session_flags <span class="kw">AS</span> (</span>
+<span id="cb1-9"><a aria-label="9"></a>  <span class="kw">SELECT</span> <span class="fu">CONCAT</span>(user_pseudo_id, <span class="st">'-'</span>, <span class="fu">CAST</span>(ga_session_id <span class="kw">AS</span> STRING)) <span class="kw">AS</span> session_key,</span>
+<span id="cb1-10"><a aria-label="10"></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'view_item'</span>)      <span class="kw">AS</span> viewed_item,</span>
+<span id="cb1-11"><a aria-label="11"></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'add_to_cart'</span>)    <span class="kw">AS</span> added_to_cart,</span>
+<span id="cb1-12"><a aria-label="12"></a>    LOGICAL_OR(event_name <span class="op">=</span> <span class="st">'purchase'</span>)       <span class="kw">AS</span> purchased</span>
+<span id="cb1-13"><a aria-label="13"></a>  <span class="kw">FROM</span> session_events <span class="kw">GROUP</span> <span class="kw">BY</span> session_key</span>
+<span id="cb1-14"><a aria-label="14"></a>)</span>
+<span id="cb1-15"><a aria-label="15"></a><span class="kw">SELECT</span></span>
+<span id="cb1-16"><a aria-label="16"></a>  COUNTIF(viewed_item)   <span class="kw">AS</span> view_item_sessions,</span>
+<span id="cb1-17"><a aria-label="17"></a>  COUNTIF(added_to_cart) <span class="kw">AS</span> add_to_cart_sessions,</span>
+<span id="cb1-18"><a aria-label="18"></a>  COUNTIF(purchased)     <span class="kw">AS</span> purchase_sessions</span>
+<span id="cb1-19"><a aria-label="19"></a><span class="kw">FROM</span> session_flags;</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <aside class="notes">
 <p>Content gets people to the store, but what happens next? This is a shortened version of a query from my GA4 SQL Pack. It unnests the session ID from GA4’s event parameters, collapses events to one row per session, and counts how many sessions reach each step of the funnel.</p>
 <style type="text/css">
@@ -634,7 +642,7 @@
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -889,7 +897,8 @@
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -898,8 +907,69 @@
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -913,6 +983,7 @@
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

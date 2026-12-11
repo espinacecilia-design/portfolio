@@ -15,7 +15,7 @@ website:
   repo-url: "https://github.com/espinacecilia-design/portfolio"
   favicon: images/favicon.png
   # GAP: paste your GA4 Measurement ID here (format G-XXXXXXXXXX). See the "How I Track This Site" page.
-  google-analytics: "G-XXXXXXXXXX"
+  google-analytics: "G-4HZ0P3BBH9"
   open-graph:
     image: images/og-card.jpg
   twitter-card: true
